@@ -5,7 +5,7 @@
 .embed #wrap{position:fixed;inset:0;margin:auto;width:min(100vw,177.78vh);height:min(56.25vw,100vh);border-radius:0}
 .veil{position:absolute;inset:0;background:rgba(48,34,20,.42);opacity:0;transition:opacity .35s;pointer-events:none;z-index:40}
 .veil.on{opacity:1}
-.memo{position:absolute;z-index:50;border-radius:8px;background:#f6efe2 url(fused/paper.webp) center/cover;box-shadow:inset 0 0 0 7px #f3e8cd,inset 0 0 0 8px rgba(120,92,52,.22),0 22px 50px rgba(0,0,0,.38)}
+.memo{position:absolute;z-index:50;border-radius:8px;background:#f6efe2 url(assets/shared-artwork/paper.webp) center/cover;box-shadow:inset 0 0 0 7px #f3e8cd,inset 0 0 0 8px rgba(120,92,52,.22),0 22px 50px rgba(0,0,0,.38)}
 .memo::before{content:"";position:absolute;left:50%;top:-1.2%;width:3.2%;aspect-ratio:1;margin-left:-1.6%;border-radius:50%;background:radial-gradient(circle at 35% 35%,#ff9c8c,#d23c2c 55%,#8f1f15);box-shadow:0 3px 4px rgba(0,0,0,.35);z-index:5}
 .memo .txt{position:absolute;left:54%;top:20%;width:39%;color:#3b3027;font-family:"Long Cang","Kaiti SC",cursive}
 .memo .txt .c{display:block;line-height:1.1;white-space:nowrap}
@@ -19,7 +19,7 @@
 #wrap{cursor:pointer}
 </style><script>(function(){var A=window.AudioContext||window.webkitAudioContext;if(!A)return;var L=[];function W(o){try{var P=window.parent;if(P!==window&&P.__AC0){L.push(P.__AC0);return P.__AC0}}catch(e){}var c=o?new A(o):new A();L.push(c);return c}W.prototype=A.prototype;window.AudioContext=window.webkitAudioContext=W;function r(){L.forEach(function(c){if(c.state==="suspended")c.resume().catch(function(){})})}["pointerdown","touchstart","touchend","mousedown","keydown","click"].forEach(function(e){window.addEventListener(e,r,true)});setInterval(r,500);})();</script><script>window.CFG=window.CFG||{};(function(){try{var P=AudioNode.prototype,oc=P.connect,M=new WeakMap();P.connect=function(d){if(d&&typeof AudioDestinationNode!=='undefined'&&d instanceof AudioDestinationNode){var c=d.context,m=M.get(c);if(!m){m=c.createGain();m.gain.value=3.5;var k=c.createDynamicsCompressor();k.threshold.value=-16;k.knee.value=6;k.ratio.value=14;k.attack.value=.002;k.release.value=.15;var ws=c.createWaveShaper(),cv=new Float32Array(1024);for(var i=0;i<1024;i++){var x=i/511.5-1;cv[i]=Math.tanh(1.3*x)/Math.tanh(1.3);}ws.curve=cv;oc.call(m,k);oc.call(k,ws);oc.call(ws,d);M.set(c,m);}if(this!==m){var a=[].slice.call(arguments);a[0]=m;return oc.apply(this,a);}}return oc.apply(this,arguments);};}catch(e){}})();window.__shown=!(window.parent!==window&&(/[?&]pre=1/.test(location.search)||(window.CFG&&CFG._pre)));window.__sq=[];(function(){var R=0.8,st=window.setTimeout;window.setTimeout=function(f,d){var a=[].slice.call(arguments);a[1]=(+d||0)*R;return st.apply(window,a);};var an=Element.prototype.animate;Element.prototype.animate=function(){var x=an.apply(this,arguments);try{x.playbackRate=1/R;}catch(e){}return x;};})();window.progVis=function(v){try{if(window.parent!==window)parent.postMessage({prog:v},'*')}catch(e){}};window.wsp=function(t,ms){if(!/敲可爱/.test(t))return;if(window.parent===window)return;window.onShow(function(){try{parent.postMessage({wsp:t,ms:ms||0},'*')}catch(e){}});};window.onShow=function(f){if(window.__shown)setTimeout(f,0);else window.__sq.push(f);};addEventListener('message',function(e){if(e.data&&e.data.show&&!window.__shown){window.__shown=true;window.__sq.splice(0).forEach(function(f){try{f()}catch(x){}});}});if(window.parent!==window){document.documentElement.classList.add('embed');window.segDone=function(){if(window.__sd)return;window.__sd=1;try{parent.postMessage({segdone:1},'*')}catch(e){}};try{Object.defineProperty(window,'innerHeight',{configurable:true,get:function(){return document.documentElement.clientHeight+600;}});}catch(e){}}</script><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>小火车旅行地图</title>
-<link rel="stylesheet" href="fonts/pf.css" media="print" onload="this.media='all'"><link rel="stylesheet" href="fonts/lc.css" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="assets/fonts/pf.css" media="print" onload="this.media='all'"><link rel="stylesheet" href="assets/fonts/lc.css" media="print" onload="this.media='all'">
 <style>
 :root{--pg:#efede9;--fg:#1e1c1a;--soft:#6a645c;--line:#d8d3cb;--card:#faf9f6;--accent:#23408a;--accent-ink:#fff}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--pg:#151413;--fg:#ece8e2;--soft:#a9a29a;--line:#34312d;--card:#1f1d1b;--accent:#8fa8ec;--accent-ink:#10172e}}
@@ -32,8 +32,8 @@ body{margin:0;background:var(--pg);color:var(--fg);font:14px/1.4 -apple-system,"
 .bar span{color:var(--soft);font-size:13px}
 .bar input{width:84px;border:1px solid var(--line);border-radius:8px;padding:5px 7px;background:var(--card);color:var(--fg);font:inherit}
 #wrap{position:relative;width:min(100%,calc((100vh - 110px) * 16 / 9));aspect-ratio:16/9;margin:0 auto;overflow:hidden;border-radius:8px}
-#stage{position:absolute;left:0;top:0;width:1600px;height:900px;transform-origin:0 0;overflow:hidden;background:#efe6d5 url(r/paper.webp);user-select:none;-webkit-user-select:none}
-#poster{position:absolute;left:500px;top:0;width:736px;height:1104px;transform:scale(.8152);transform-origin:0 0;background:url(r/poster.webp) 0 0/736px 1104px;box-shadow:0 12px 40px rgba(80,55,25,.28)}
+#stage{position:absolute;left:0;top:0;width:1600px;height:900px;transform-origin:0 0;overflow:hidden;background:#efe6d5 url(assets/train-map/paper.webp);user-select:none;-webkit-user-select:none}
+#poster{position:absolute;left:500px;top:0;width:736px;height:1104px;transform:scale(.8152);transform-origin:0 0;background:url(assets/train-map/poster.webp) 0 0/736px 1104px;box-shadow:0 12px 40px rgba(80,55,25,.28)}
 #poster svg{position:absolute;inset:0;overflow:visible}
 .tt{position:absolute;left:0;right:0;text-align:center;white-space:nowrap;font-family:"Playfair Display",Georgia,serif;color:#24304f}
 .lb{position:absolute;white-space:nowrap;font:600 25px/1 "Songti SC","STSong","Noto Serif SC","Source Han Serif SC","SimSun",serif;color:#22304f;background:rgba(251,247,239,.86);padding:5px 10px;border-radius:6px;box-shadow:0 1px 3px rgba(80,55,25,.18);opacity:0;transition:opacity .5s,transform .5s;transform:translateY(6px)}
@@ -60,7 +60,7 @@ body{margin:0;background:var(--pg);color:var(--fg);font:14px/1.4 -apple-system,"
     <div class="tt" style="top:1014px;font-size:36px">Love Rail Times</div>
     <svg viewBox="0 0 736 1104"><path id="fix" fill="none" stroke="#c46d73" stroke-width="5" stroke-dasharray="11 7" stroke-linecap="round"/><path id="loop" fill="none" stroke="none"/></svg>
     <div id="labels"></div>
-    <img id="train" src="r/train.webp" alt="小火车">
+    <img id="train" src="assets/train-map/train.webp" alt="小火车">
   </div>
   <div class="veil" id="veil"></div><p id="hint"></p>
 </div></div>
@@ -87,7 +87,7 @@ function put(len){ var p = loop.getPointAtLength(len), q = loop.getPointAtLength
   tf = Math.cos(t * Math.PI / 180) >= 0 ? "rotate(" + t + "deg)" : "rotate(" + (t - 180) + "deg) scaleX(-1)";
   var tr = $("train"); tr.style.left = p.x + "px"; tr.style.top = p.y + "px"; tr.style.transform = tf; }
 var RC = (window.CFG && CFG.trip && CFG.trip.map === "rail") ? CFG.trip : null;
-var DEFPH = [["ph/m1.webp", "ph/m2.webp", "ph/m3.webp"], ["ph/m4.webp", "ph/m5.webp", "ph/m6.webp"], ["ph/m7.webp", "ph/m8.webp", "ph/m9.webp"], ["ph/m10.webp", "ph/m11.webp", "ph/m12.webp"]];
+var DEFPH = [["assets/sample-photos/m1.webp", "assets/sample-photos/m2.webp", "assets/sample-photos/m3.webp"], ["assets/sample-photos/m4.webp", "assets/sample-photos/m5.webp", "assets/sample-photos/m6.webp"], ["assets/sample-photos/m7.webp", "assets/sample-photos/m8.webp", "assets/sample-photos/m9.webp"], ["assets/sample-photos/m10.webp", "assets/sample-photos/m11.webp", "assets/sample-photos/m12.webp"]];
 var STOPS = [{l:"海边看了一整场日落。"}, {l:"在雪山前比了一个心。"}, {l:"沿着湖边骑了一下午。"}, {l:"晚上找了家小酒馆。"}];
 if (RC) { HOMENAME = RC.home && RC.home.name || HOMENAME; NAMES = RC.stops.map(function(x){ return x.city || ""; }); N = Math.max(2, Math.min(4, RC.stops.length)); var DL = STOPS; STOPS = RC.stops.map(function(x, i){ var own = x.g && x.g.length; return {l:x.def ? DL[i % 4].l : (x.l || ""), g:own ? x.g : DEFPH[i % 4], o:own ? x.o : null}; }); }
 var AC0 = null; function toot(){ try { AC0 = AC0 || new (window.AudioContext || window.webkitAudioContext)(); if (AC0.state !== "running") AC0.resume(); var t = AC0.currentTime; [[0, 660], [.18, 784]].forEach(function(q){ var o = AC0.createOscillator(), g = AC0.createGain(); o.type = "triangle"; o.frequency.value = q[1]; g.gain.setValueAtTime(0, t + q[0]); g.gain.linearRampToValueAtTime(.18, t + q[0] + .03); g.gain.exponentialRampToValueAtTime(.001, t + q[0] + .35); o.connect(g); g.connect(AC0.destination); o.start(t + q[0]); o.stop(t + q[0] + .4); }); } catch (e) {} }

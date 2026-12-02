@@ -1,9 +1,9 @@
 <!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <!--CFG--><style>html,body{touch-action:none;overscroll-behavior:none}</style><script>(function(){var A=window.AudioContext||window.webkitAudioContext;if(!A)return;var L=[];function W(o){try{var P=window.parent;if(P!==window&&P.__AC0){L.push(P.__AC0);return P.__AC0}}catch(e){}var c=o?new A(o):new A();L.push(c);return c}W.prototype=A.prototype;window.AudioContext=window.webkitAudioContext=W;function r(){L.forEach(function(c){if(c.state==="suspended")c.resume().catch(function(){})})}["pointerdown","touchstart","touchend","mousedown","keydown","click"].forEach(function(e){window.addEventListener(e,r,true)});setInterval(r,500);})();</script><script>window.CFG=window.CFG||{};(function(){try{var P=AudioNode.prototype,oc=P.connect,M=new WeakMap();P.connect=function(d){if(d&&typeof AudioDestinationNode!=='undefined'&&d instanceof AudioDestinationNode){var c=d.context,m=M.get(c);if(!m){m=c.createGain();m.gain.value=3.5;var k=c.createDynamicsCompressor();k.threshold.value=-16;k.knee.value=6;k.ratio.value=14;k.attack.value=.002;k.release.value=.15;var ws=c.createWaveShaper(),cv=new Float32Array(1024);for(var i=0;i<1024;i++){var x=i/511.5-1;cv[i]=Math.tanh(1.3*x)/Math.tanh(1.3);}ws.curve=cv;oc.call(m,k);oc.call(k,ws);oc.call(ws,d);M.set(c,m);}if(this!==m){var a=[].slice.call(arguments);a[0]=m;return oc.apply(this,a);}}return oc.apply(this,arguments);};}catch(e){}})();window.__shown=!(window.parent!==window&&(/[?&]pre=1/.test(location.search)||(window.CFG&&CFG._pre)));window.__sq=[];(function(){var R=0.8,st=window.setTimeout;window.setTimeout=function(f,d){var a=[].slice.call(arguments);a[1]=(+d||0)*R;return st.apply(window,a);};var an=Element.prototype.animate;Element.prototype.animate=function(){var x=an.apply(this,arguments);try{x.playbackRate=1/R;}catch(e){}return x;};})();window.progVis=function(v){try{if(window.parent!==window)parent.postMessage({prog:v},'*')}catch(e){}};window.wsp=function(t,ms){if(!/敲可爱/.test(t))return;if(window.parent===window)return;window.onShow(function(){try{parent.postMessage({wsp:t,ms:ms||0},'*')}catch(e){}});};window.onShow=function(f){if(window.__shown)setTimeout(f,0);else window.__sq.push(f);};addEventListener('message',function(e){if(e.data&&e.data.show&&!window.__shown){window.__shown=true;window.__sq.splice(0).forEach(function(f){try{f()}catch(x){}});}});if(window.parent!==window){document.documentElement.classList.add('embed');window.segDone=function(){if(window.__sd)return;window.__sd=1;try{parent.postMessage({segdone:1},'*')}catch(e){}};try{Object.defineProperty(window,'innerHeight',{configurable:true,get:function(){return document.documentElement.clientHeight+600;}});}catch(e){}}</script>
-<style>.embed body{padding:0!important;margin:0!important;background:#000!important;overflow:hidden}.embed .bar,.embed h1,.embed h2,.embed .tip,.embed #tabs,.embed [role=group],.embed .prog2,.embed .titles,.embed .covers{display:none!important}.embed .wrap{max-width:none!important;gap:0!important;margin:0!important;padding:0!important}.embed .stage{border-radius:0!important;box-shadow:none!important;max-height:none!important}.embed *{cursor:url(f15/hand2.webp) 23 1,pointer!important}</style></head><body>
+<style>.embed body{padding:0!important;margin:0!important;background:#000!important;overflow:hidden}.embed .bar,.embed h1,.embed h2,.embed .tip,.embed #tabs,.embed [role=group],.embed .prog2,.embed .titles,.embed .covers{display:none!important}.embed .wrap{max-width:none!important;gap:0!important;margin:0!important;padding:0!important}.embed .stage{border-radius:0!important;box-shadow:none!important;max-height:none!important}.embed *{cursor:url(assets/shared-sounds-and-cursor/hand2.webp) 23 1,pointer!important}</style></head><body>
 <title>新环节小样</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<link rel="stylesheet" href="fonts/lc.css" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="assets/fonts/lc.css" media="print" onload="this.media='all'">
 <style>
 :root{
   --bg:#efede9; --fg:#1e1c1a; --soft:#5d5852; --line:#d8d3cb; --card:#faf9f6;
@@ -27,7 +27,7 @@ button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 .btn{border:0;border-radius:999px;padding:8px 16px;font-size:14px;font-weight:600;cursor:pointer;background:var(--accent);color:var(--accent-ink);margin-left:auto}
 .tip{margin:0;font-size:13px;color:var(--soft);line-height:1.6;min-height:3.2em}
 .holder{width:100%;display:flex;justify-content:center}
-.stage{cursor:url(d/hand2.webp) 23 1,pointer;position:relative;overflow:hidden;isolation:isolate;border-radius:10px;box-shadow:0 12px 30px rgba(0,0,0,.14);-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;touch-action:none;cursor:pointer}
+.stage{cursor:url(assets/photos-and-gifts/hand2.webp) 23 1,pointer;position:relative;overflow:hidden;isolation:isolate;border-radius:10px;box-shadow:0 12px 30px rgba(0,0,0,.14);-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;touch-action:none;cursor:pointer}
 .stage img{-webkit-user-drag:none;pointer-events:none;display:block;position:absolute;max-width:none}
 .hint{position:absolute;margin:0;font-family:var(--hand);color:#5a4632;pointer-events:none;transition:opacity .15s;z-index:90;white-space:nowrap}
 .cap{position:absolute;margin:0;font-family:var(--hand);color:#4a3626;pointer-events:none;z-index:85;line-height:1.35;opacity:0}
@@ -127,7 +127,7 @@ if (!TIPS[cur]) cur = "cam";
 
 function el(tag, cls, parent){ var e = document.createElement(tag); if (cls) e.className = cls; if (parent) parent.appendChild(e); return e; }
 function later(fn, ms){ var me = S; S.timers.push(setTimeout(function(){ if (!me.dead) fn(); }, ms)); }
-function pic(src, b, k, ox, oy, z, par){ var i = el("img", "", par || stage); i.alt = ""; i.src = (window.CFG && CFG.img && CFG.img[src]) || ("d/" + src); i.style.left = (ox + b[0] * k) + "px"; i.style.top = (oy + b[1] * k) + "px"; i.style.width = b[2] * k + "px"; i.style.height = b[3] * k + "px"; if (z != null) i.style.zIndex = z; return i; }
+function pic(src, b, k, ox, oy, z, par){ var i = el("img", "", par || stage); i.alt = ""; i.src = (window.CFG && CFG.img && CFG.img[src]) || ("assets/photos-and-gifts/" + src); i.style.left = (ox + b[0] * k) + "px"; i.style.top = (oy + b[1] * k) + "px"; i.style.width = b[2] * k + "px"; i.style.height = b[3] * k + "px"; if (z != null) i.style.zIndex = z; return i; }
 function hint(t, x, y){ var h = S.hint; if (!h) h = S.hint = el("p", "hint", stage); if (t == null) { h.style.opacity = "0"; return; }
   var base = Math.max(15, L.H * .045), room = L.W - x - L.W * .025, n = Array.from(t).length, fs = base, lines = 1;
   if (n * fs > room) { fs = Math.max(11, room / n); if (n * fs > room) { lines = 2; fs = Math.min(base, Math.max(10, room * 2 / n * .96)); } }
@@ -174,8 +174,8 @@ var EYES = GEN ? (CFG.pola ? (CFG.polaEyes || null) : DEF_EYES) : null;
 var GHAT = {hat1:{w:1.75, lean:-13, t:14}, hat2:{w:1.85, lean:27, t:14}, hatY:{w:1.6, lean:-4, t:14}, crown:{w:1.55, lean:0, t:4}, hatB:{w:1.5, lean:-13, t:14}}, GLS = {glass1:.41, glass2:.5};
 var GSTK = [
   {k:"hat1", cat:"hat", ax:.5, ay:.95, alt:"蓝色派对帽"}, {k:"hat2", cat:"hat", ax:.3, ay:.9, alt:"绿色派对帽"},
-  {k:"hatY", cat:"hat", ax:.55, ay:.86, src:"k/hatY.webp", alt:"生日快乐尖帽"}, {k:"crown", cat:"hat", ax:.5, ay:.95, src:"k/crown.webp", alt:"毛毡小王冠"},
-  {k:"hatB", cat:"hat", ax:.5, ay:.93, src:"d/hatB.webp", alt:"红条纹派对帽"}];
+  {k:"hatY", cat:"hat", ax:.55, ay:.86, src:"assets/birthday-stickers/hatY.webp", alt:"生日快乐尖帽"}, {k:"crown", cat:"hat", ax:.5, ay:.95, src:"assets/birthday-stickers/crown.webp", alt:"毛毡小王冠"},
+  {k:"hatB", cat:"hat", ax:.5, ay:.93, src:"assets/photos-and-gifts/hatB.webp", alt:"红条纹派对帽"}];
 M.hatY = [0, 0, 105, 150]; M.crown = [0, 0, 175, 239]; M.hatB = [0, 0, 202, 322];
 var CARD = {cx:.5, cy:.5, r:.46};   /* 剪出来的是一枚花边圆卡片（相对照片的位置） */
 var HSIDE = EYES && (EYES[0][0] + EYES[1][0]) / 2 > .52 ? -1 : 1;   /* 脸偏右，帽子往左歪；反之往右 */
@@ -190,13 +190,13 @@ function genFit(d){
   var a = EYES[0], b = EYES[1]; if (a[0] > b[0]) { var t = a; a = b; b = t; }
   var dist = Math.hypot(b[0] - a[0], b[1] - a[1]); return {tx:(a[0] + b[0]) / 2, ty:(a[1] + b[1]) / 2, w:dist / GLS[d.k], r:Math.atan2(b[1] - a[1], b[0] - a[0]) * 180 / Math.PI};
 }
-function buildCam(){ var W = L.W, H = L.H; stage.style.background = "#efe6d6 url(fused/paper.webp) center/cover";
+function buildCam(){ var W = L.W, H = L.H; stage.style.background = "#efe6d6 url(assets/shared-artwork/paper.webp) center/cover";
   var kc = .62 * H / 555, ox = W - 736 * kc, oy = 0;
   S.cam = pic("cam.webp", M.cam, kc, ox, oy, 10);
   var sx0 = ox + M.slot[0] * kc, sx1 = ox + M.slot[2] * kc, sy = oy + M.slot[1] * kc, pw = (sx1 - sx0) * .78;
   var c = el("div", "clip", stage); c.style.left = ((sx0 + sx1) / 2 - pw / 2 - 6) + "px"; c.style.top = sy + "px"; c.style.width = (pw + 12) + "px"; c.style.height = (pw * 1.2 + 24) + "px"; c.style.zIndex = 11;
   var pr = el("div", "print", c); pr.style.left = "6px"; pr.style.top = "0"; pr.style.width = pw + "px"; pr.style.height = pw * 1.18 + "px"; pr.style.transform = "translateY(-102%)";
-  var ph = el("div", "ph", pr), im = el("img", "pic", ph); im.alt = "寿星"; im.src = (window.CFG && CFG.pola) || "d/photo.webp"; el("div", "dev", ph);
+  var ph = el("div", "ph", pr), im = el("img", "pic", ph); im.alt = "寿星"; im.src = (window.CFG && CFG.pola) || "assets/photos-and-gifts/photo.webp"; el("div", "dev", ph);
   S.pr = pr; S.ph = ph; S.phase = "shoot"; S.placed = {};
   hint("点一下快门，给寿星拍一张", W * .08, H * .12);
   S.down = function(p){
@@ -246,7 +246,7 @@ function tray(){
   var list = GEN ? GSTK : STK;
   list.forEach(function(d, i){
     var b = M[d.k], s = H * (GEN ? .13 : .15) / Math.max(b[2], b[3] * .9), x = GEN ? W * (.56 + i * .083) : W * (.6 + i * .095), y = H * .8 - b[3] * s / 2;
-    var e = el("img", "", stage); e.src = d.src || "d/" + d.k + ".webp"; e.alt = d.alt || ["蓝色派对帽", "黄色派对帽", "紫色墨镜", "像素墨镜"][i];
+    var e = el("img", "", stage); e.src = d.src || "assets/photos-and-gifts/" + d.k + ".webp"; e.alt = d.alt || ["蓝色派对帽", "黄色派对帽", "紫色墨镜", "像素墨镜"][i];
     e.style.left = x + "px"; e.style.top = y + "px"; e.style.width = b[2] * s + "px"; e.style.height = b[3] * s + "px"; e.style.zIndex = 30;
     e.animate([{opacity:0, transform:"translateY(20px) scale(.7)"}, {opacity:1, transform:"none"}], {duration:400, delay:i * 90, fill:"backwards", easing:"cubic-bezier(.3,1.4,.5,1)"});
     S.tray.push({e:e, def:d});
@@ -318,7 +318,7 @@ function buildGift(){
   S.lid = pic("lid.webp", M.lid, k, ox, oy, 6, g); S.lid.style.transform = LIDOPEN;
   S.bow = pic("bow.webp", M.bow, k, ox, oy, 7, g); S.bow.style.transform = "scale(0)"; S.bow.style.transformOrigin = "45% 85%";
   var s = H * .17, defs = [
-    function(e){ e.className = "item mini"; var i = el("img", "", e); i.src = "d/photo.webp"; i.alt = "拍立得"; e.style.width = s * .85 + "px"; e.style.height = s + "px"; },
+    function(e){ e.className = "item mini"; var i = el("img", "", e); i.src = "assets/photos-and-gifts/photo.webp"; i.alt = "拍立得"; e.style.width = s * .85 + "px"; e.style.height = s + "px"; },
     function(e){ e.className = "item stub"; e.innerHTML = "登机牌票根<small>目的地：我们的以后</small>"; e.style.width = s * 1.25 + "px"; e.style.height = s * .62 + "px"; e.style.fontSize = s * .12 + "px"; },
     function(e){ e.className = "item book"; e.innerHTML = "阿哲专属<br>兑换券<i>永久有效</i>"; e.style.width = s * .8 + "px"; e.style.height = s * 1.05 + "px"; e.style.fontSize = s * .13 + "px"; }
   ];
@@ -404,7 +404,7 @@ function openHead(){
   S.flies.forEach(function(f, i){ f.animate([{transform:f.dataset.t}, {transform:"translate(0,-10px) rotate(12deg)", offset:.6}, {transform:"none"}], {duration:1000, delay:350 + i * 110, easing:"ease-out", fill:"backwards"}); f.style.transform = "none"; });
   var tot = 0; PT.forEach(function(t){ tot += t[1] === "∞" ? 9 : t[1]; });
   S.tags = PT.map(function(t, i){
-    var e = el("div", "ptag", stage); e.innerHTML = (t[5] ? "<img src='d/" + t[5] + ".webp' alt=''>" : "") + t[0] + " <em>" + (t[1] === "∞" ? "∞" : t[1] + "%") + "</em>"; e.style.fontSize = H * .052 + "px";
+    var e = el("div", "ptag", stage); e.innerHTML = (t[5] ? "<img src='assets/photos-and-gifts/" + t[5] + ".webp' alt=''>" : "") + t[0] + " <em>" + (t[1] === "∞" ? "∞" : t[1] + "%") + "</em>"; e.style.fontSize = H * .052 + "px";
     e.style.left = W * t[2] + "px"; e.style.top = H * t[3] + "px"; e.style.opacity = "0"; e.dataset.r = t[4];
     later(function(){
       var r = rect(e), dx = 310 * k - r.x, dy = 470 * k - r.y; e.style.opacity = "1"; pop();
@@ -643,7 +643,7 @@ function afterCut(sv, sc){
   var tp = S.ph.cloneNode(true); tp.style.cssText = "position:absolute;left:0;top:0;width:100%;aspect-ratio:1;background:transparent";
   var dv = tp.querySelector(".dev"); if (dv) dv.remove();
   var pi = tp.querySelector("img.pic"); pi.getAnimations().forEach(function(a){ a.cancel(); }); pi.style.filter = "none";
-  pi.style.webkitMaskImage = pi.style.maskImage = "url(d/facemask.webp)"; pi.style.webkitMaskSize = pi.style.maskSize = "100% 100%";
+  pi.style.webkitMaskImage = pi.style.maskImage = "url(assets/photos-and-gifts/facemask.webp)"; pi.style.webkitMaskSize = pi.style.maskSize = "100% 100%";
   var bd = el("div", "", wrap); bd.style.cssText = "position:absolute;inset:0;filter:drop-shadow(5px 0 0 #fff) drop-shadow(-5px 0 0 #fff) drop-shadow(0 5px 0 #fff) drop-shadow(0 -5px 0 #fff) drop-shadow(0 4px 6px rgba(0,0,0,.25))";
   bd.appendChild(tp);
   S.pr.animate([{opacity:1, transform:"none"}, {opacity:0, transform:"translateY(25%) rotate(10deg)"}], {duration:650, easing:"ease-in", fill:"forwards"});
@@ -654,7 +654,7 @@ function afterCut(sv, sc){
     var st = el("div", "", wrap); st.style.cssText = "position:absolute;left:47%;top:88%;width:" + H * .012 + "px;height:" + H * .22 + "px;background:linear-gradient(90deg,#d8b98a,#f0dcb6,#c9a372);border-radius:2px;z-index:-1";
     st.animate([{transform:"translateY(-60%)", opacity:0}, {transform:"none", opacity:1}], {duration:350, fill:"backwards"});
     if (S.combo) { comboCake(wrap, r); return; }
-    var kc = H * .96 / 894, cx0 = W * .05, cake = el("img", "", stage); cake.src = "d/cake_collage.webp"; cake.alt = "拼贴蛋糕";
+    var kc = H * .96 / 894, cx0 = W * .05, cake = el("img", "", stage); cake.src = "assets/photos-and-gifts/cake_collage.webp"; cake.alt = "拼贴蛋糕";
     cake.style.cssText += ";left:" + cx0 + "px;top:" + H * .1 + "px;width:" + 667 * kc + "px;height:" + 894 * kc + "px;z-index:4;border-radius:6px;box-shadow:0 6px 20px rgba(0,0,0,.15)";
     cake.animate([{opacity:0, transform:"translateX(-30%)"}, {opacity:1, transform:"none"}], {duration:600, delay:300, fill:"backwards"});
     var ix = cx0 + 690 * .6 * kc, iy = H * .1 + 350 * .6 * kc, s = H * .2 / r.w;
@@ -692,14 +692,14 @@ function afterCutGen(sv, sc){
 function buildCream(){
   var W = L.W, H = L.H; stage.style.background = "#efe6d6";
   var b = M.creamcake, k = .6 * H / b[3], cx = W * .38, by = H * .95, ox = cx - b[2] * k / 2, oy = by - b[3] * k; S.k = k; S.ox = ox; S.oy = oy;
-  var ck = el("img", "", stage); ck.src = "d/creamcake.webp"; ck.alt = "奶油蛋糕"; ck.style.left = ox + "px"; ck.style.top = oy + "px"; ck.style.width = b[2] * k + "px"; ck.style.height = b[3] * k + "px"; ck.style.zIndex = 5; ck.style.filter = "drop-shadow(0 10px 14px rgba(60,40,20,.2))";
+  var ck = el("img", "", stage); ck.src = "assets/photos-and-gifts/creamcake.webp"; ck.alt = "奶油蛋糕"; ck.style.left = ox + "px"; ck.style.top = oy + "px"; ck.style.width = b[2] * k + "px"; ck.style.height = b[3] * k + "px"; ck.style.zIndex = 5; ck.style.filter = "drop-shadow(0 10px 14px rgba(60,40,20,.2))";
   var th = H * .46, tw = th * M.topperB[0] / M.topperB[1];
   var tp = el("div", "", stage); tp.style.cssText = "position:absolute;z-index:6;width:" + tw + "px;height:" + (th * .95 + H * .08) + "px;left:" + (ox + (600 - b[0]) * k - tw / 2) + "px;top:" + (oy + (748 - b[1]) * k - th * .95 - H * .08) + "px;transform-origin:50% 100%";
   var stick = el("div", "", tp); stick.style.cssText = "position:absolute;left:50%;top:" + th * .9 + "px;width:" + H * .012 + "px;height:" + (H * .08 + th * .05) + "px;background:linear-gradient(90deg,#d8b98a,#f0dcb6,#c9a372);border-radius:2px";
-  var ti = el("img", "", tp); ti.src = "d/topperB.webp"; ti.alt = "阿哲的纸片大头"; ti.style.left = "0"; ti.style.top = "0"; ti.style.width = tw + "px"; ti.style.height = th + "px"; ti.style.filter = "drop-shadow(0 4px 6px rgba(0,0,0,.2))";
+  var ti = el("img", "", tp); ti.src = "assets/photos-and-gifts/topperB.webp"; ti.alt = "阿哲的纸片大头"; ti.style.left = "0"; ti.style.top = "0"; ti.style.width = tw + "px"; ti.style.height = th + "px"; ti.style.filter = "drop-shadow(0 4px 6px rgba(0,0,0,.2))";
   tp.style.transform = "translateY(" + (-H * 1.2) + "px)"; S.tp = tp;
   var dk = el("div", "", stage); dk.style.cssText = "position:absolute;inset:0;z-index:20;pointer-events:none;opacity:0;background:radial-gradient(ellipse 34% 52% at 38% 48%, rgba(255,200,130,.05), rgba(12,8,18,.78) 70%)"; S.dk = dk;
-  var mb = M.mugs, mk = W * .44 / mb[2]; var mg = el("img", "", stage); mg.src = "d/mugs.webp"; mg.alt = "两杯啤酒"; mg.style.cssText += ";-webkit-mask-image:linear-gradient(90deg,#000 80%,transparent);mask-image:linear-gradient(90deg,#000 80%,transparent);z-index:25;left:" + (W * .5 - mb[2] * mk / 2) + "px;top:" + (H - mb[3] * mk * .98) + "px;width:" + mb[2] * mk + "px;height:" + mb[3] * mk + "px;transform:translateY(110%)"; S.mg = mg;
+  var mb = M.mugs, mk = W * .44 / mb[2]; var mg = el("img", "", stage); mg.src = "assets/photos-and-gifts/mugs.webp"; mg.alt = "两杯啤酒"; mg.style.cssText += ";-webkit-mask-image:linear-gradient(90deg,#000 80%,transparent);mask-image:linear-gradient(90deg,#000 80%,transparent);z-index:25;left:" + (W * .5 - mb[2] * mk / 2) + "px;top:" + (H - mb[3] * mk * .98) + "px;width:" + mb[2] * mk + "px;height:" + mb[3] * mk + "px;transform:translateY(110%)"; S.mg = mg;
   S.phase = "insert"; hint("点一下，把寿星插到蛋糕上", W * .62, H * .1);
   S.down = function(p){ return S.phase === "toast" ? {y:p[1], d:0} : null; };
   S.move = function(d, p){ if (S.phase !== "toast") return; d.d = Math.max(0, d.y - p[1]); S.mg.style.transform = "translateY(" + (-Math.min(d.d, H * .3)) + "px)"; if (d.d > H * .16) { S.drag = null; toast(); } };
@@ -734,7 +734,7 @@ function toast(){ setTimeout(function(){ window.segDone&&segDone(); }, 2300);
 function buildCombo(){ buildCam(); S.topper = true; S.combo = true; }
 function comboCake(wrap, r){
   var W = L.W, H = L.H, b = M.creamcake, k = .55 * H / b[3], cx = W * .36, by = H * .97, ox = cx - b[2] * k / 2, oy = by - b[3] * k;
-  var ck = el("img", "", stage); ck.src = "d/creamcake.webp"; ck.alt = "奶油蛋糕";
+  var ck = el("img", "", stage); ck.src = "assets/photos-and-gifts/creamcake.webp"; ck.alt = "奶油蛋糕";
   ck.style.cssText += ";left:" + ox + "px;top:" + oy + "px;width:" + b[2] * k + "px;height:" + b[3] * k + "px;z-index:5;filter:drop-shadow(0 12px 16px rgba(60,40,20,.22))";
   ck.animate([{opacity:0, transform:"translateY(25%)"}, {opacity:1, transform:"none"}], {duration:800, easing:"cubic-bezier(.3,1.15,.5,1)", fill:"backwards"});
   var sb = r.sb || [r.w * .5, r.h * .88 + H * .22], s = r.s || H * .25 / r.w, T = M.cakeTop;
@@ -745,7 +745,7 @@ function comboCake(wrap, r){
   S.insA = at(tx, ty, -11); S.insB = at(tx, ty, -15.5);
   wrap.animate([{transform:"none"}, {transform:S.wait}], {duration:800, easing:"ease-in-out", fill:"forwards"});
   var dk = el("div", "", stage); dk.style.cssText = "position:absolute;inset:0;z-index:20;pointer-events:none;opacity:0;background:radial-gradient(ellipse 30% 50% at 36% 50%, rgba(255,200,130,.06), rgba(12,8,18,.8) 72%)"; S.dk = dk;
-  var mb = M.mugs, mk = W * .44 / mb[2], mg = el("img", "", stage); mg.src = "d/mugs.webp"; mg.alt = "两杯啤酒";
+  var mb = M.mugs, mk = W * .44 / mb[2], mg = el("img", "", stage); mg.src = "assets/photos-and-gifts/mugs.webp"; mg.alt = "两杯啤酒";
   mg.style.cssText += ";-webkit-mask-image:linear-gradient(90deg,#000 80%,transparent);mask-image:linear-gradient(90deg,#000 80%,transparent);z-index:25;left:" + (W * .5 - mb[2] * mk / 2) + "px;top:" + (H - mb[3] * mk * .98) + "px;width:" + mb[2] * mk + "px;height:" + mb[3] * mk + "px;transform:translateY(110%)"; S.mg = mg;
   S.wrap = wrap; S.at = at; S.tpos = [tx, ty]; S.wpos = [W * .76, H * .78];
   later(function(){ S.phase = "insert"; hint("拖着寿星，插到蛋糕上（点一下也行）", W * .5, H * .06); }, 200);
@@ -885,11 +885,11 @@ function stickerEl(kind, sz){
 }
 function giftView(par, x, y, h, c){
   var g = el("div", "", par); g.style.cssText = "position:absolute;left:" + x + "px;top:" + y + "px;width:0;height:0";
-  var w = h * WBOX[c.box][2], im = el("img", "", g); im.alt = "礼盒"; im.src = "d/" + WBOX[c.box][1];
+  var w = h * WBOX[c.box][2], im = el("img", "", g); im.alt = "礼盒"; im.src = "assets/photos-and-gifts/" + WBOX[c.box][1];
   im.style.cssText = "position:absolute;left:" + (-w / 2) + "px;top:" + (-h) + "px;width:" + w + "px;height:" + h + "px;filter:drop-shadow(0 14px 16px rgba(70,45,20,.25))";
   var o = {g:g, im:im, w:w, h:h};
   if (c.st != null) { var s = stickerEl(WST[c.st][1], h * .2); s.style.left = (-w * .34) + "px"; s.style.top = (-h * .5) + "px"; g.appendChild(s); o.st = s; }
-  if (c.tag != null) { var t = el("div", "", g); t.textContent = WTAG[c.tag]; t.style.cssText = "position:absolute;left:" + (w * .22) + "px;top:" + (-h * .78) + "px;padding:.45em .8em .4em 1.3em;background:#d9b588 url(o/kraft.webp) center/cover;color:#3e2a1a;font-family:var(--hand);font-size:" + h * .075 + "px;white-space:nowrap;clip-path:polygon(16% 0,100% 0,100% 100%,16% 100%,0 50%);transform:rotate(16deg);transform-origin:0 50%"; o.tag = t; }
+  if (c.tag != null) { var t = el("div", "", g); t.textContent = WTAG[c.tag]; t.style.cssText = "position:absolute;left:" + (w * .22) + "px;top:" + (-h * .78) + "px;padding:.45em .8em .4em 1.3em;background:#d9b588 url(assets/gift-envelope/kraft.webp) center/cover;color:#3e2a1a;font-family:var(--hand);font-size:" + h * .075 + "px;white-space:nowrap;clip-path:polygon(16% 0,100% 0,100% 100%,16% 100%,0 50%);transform:rotate(16deg);transform-origin:0 50%"; o.tag = t; }
   return o;
 }
 function labelEl(o){
@@ -898,9 +898,9 @@ function labelEl(o){
   return l;
 }
 function buildWrap(){
-  var W = L.W, H = L.H; stage.style.background = "#efe6d6 url(fused/paper.webp) center/cover";
+  var W = L.W, H = L.H; stage.style.background = "#efe6d6 url(assets/shared-artwork/paper.webp) center/cover";
   S.c = {box:null, st:null, tag:null}; S.step = 0; S.busy = false;
-  var ct = el("div", "", stage); ct.style.cssText = "position:absolute;left:0;right:0;bottom:0;height:" + H * .2 + "px;background:#c99b66 url(o/kraft.webp) center/cover;box-shadow:0 -6px 14px rgba(70,40,15,.18);z-index:1";
+  var ct = el("div", "", stage); ct.style.cssText = "position:absolute;left:0;right:0;bottom:0;height:" + H * .2 + "px;background:#c99b66 url(assets/gift-envelope/kraft.webp) center/cover;box-shadow:0 -6px 14px rgba(70,40,15,.18);z-index:1";
   var lip = el("div", "", stage); lip.style.cssText = "position:absolute;left:0;right:0;bottom:" + H * .2 + "px;height:" + H * .022 + "px;background:#a87a48;z-index:1";
   S.gx = W * .27; S.gy = H * .81; S.gh = H * .5;
   S.ph = el("div", "", stage); S.ph.style.cssText = "position:absolute;z-index:2;left:" + (S.gx - H * .2) + "px;top:" + (S.gy - H * .42) + "px;width:" + H * .4 + "px;height:" + H * .42 + "px;border:3px dashed rgba(120,92,52,.35);border-radius:10px;display:flex;align-items:center;justify-content:center;font-family:var(--hand);font-size:" + H * .06 + "px;color:rgba(120,92,52,.5)"; S.ph.textContent = "？";
@@ -916,8 +916,8 @@ function wrapStep(){
   items.forEach(function(it, i){
     var r = [-3, 2, -2][i], tg = el("button", "", row); tg.type = "button"; tg.setAttribute("aria-label", st === 2 ? it : it[0]);
     tg.style.cssText = "position:relative;border:0;cursor:inherit;width:" + W * .135 + "px;height:" + H * .32 + "px;padding:" + H * .055 + "px " + H * .012 + "px " + H * .02 + "px;isolation:isolate;background:none;display:flex;flex-direction:column;align-items:center;justify-content:space-between;transform-origin:50% 0;transform:rotate(" + r + "deg);font-family:var(--hand);color:#3e2a1a;font-size:" + H * .04 + "px;line-height:1.2";
-    var tbg = el("i", "", tg); tbg.style.cssText = "position:absolute;inset:0;z-index:-1;background:#dcbb8f url(o/kraft.webp) center/cover;clip-path:polygon(24% 0,76% 0,100% 11%,100% 100%,0 100%,0 11%)"; var hole = el("i", "", tg); hole.style.cssText = "position:absolute;left:50%;top:" + H * .016 + "px;width:" + H * .024 + "px;height:" + H * .024 + "px;margin-left:" + (-H * .012) + "px;border-radius:50%;background:#efe6d6;box-shadow:inset 0 1px 2px rgba(0,0,0,.35)";
-    if (st === 0) { var im = el("img", "", tg); im.alt = ""; im.src = "d/" + it[1]; im.style.cssText = "position:relative;left:auto;top:auto;height:" + H * .17 + "px;width:auto;margin-top:" + H * .01 + "px"; el("span", "", tg).textContent = it[0]; }
+    var tbg = el("i", "", tg); tbg.style.cssText = "position:absolute;inset:0;z-index:-1;background:#dcbb8f url(assets/gift-envelope/kraft.webp) center/cover;clip-path:polygon(24% 0,76% 0,100% 11%,100% 100%,0 100%,0 11%)"; var hole = el("i", "", tg); hole.style.cssText = "position:absolute;left:50%;top:" + H * .016 + "px;width:" + H * .024 + "px;height:" + H * .024 + "px;margin-left:" + (-H * .012) + "px;border-radius:50%;background:#efe6d6;box-shadow:inset 0 1px 2px rgba(0,0,0,.35)";
+    if (st === 0) { var im = el("img", "", tg); im.alt = ""; im.src = "assets/photos-and-gifts/" + it[1]; im.style.cssText = "position:relative;left:auto;top:auto;height:" + H * .17 + "px;width:auto;margin-top:" + H * .01 + "px"; el("span", "", tg).textContent = it[0]; }
     else if (st === 1) { var sk = stickerEl(it[1], H * .13); sk.style.position = "relative"; sk.style.marginTop = H * .03 + "px"; tg.appendChild(sk); el("span", "", tg).textContent = it[0]; }
     else { var tx = el("span", "", tg); tx.textContent = it; tx.style.cssText = "margin:auto 0;font-size:" + H * .048 + "px;text-align:center"; }
     tg.animate([{transform:"rotate(" + (r - 16) + "deg)", opacity:0}, {transform:"rotate(" + (r + 6) + "deg)", opacity:1, offset:.6}, {transform:"rotate(" + r + "deg)", opacity:1}], {duration:650, delay:i * 90, easing:"ease-out", fill:"backwards"});
@@ -949,8 +949,8 @@ function wrapSend(){
   later(function(){ cap("包好了，<br>今晚就送到你手上。", W * .2, H * .3, H * .08); window.segDone && segDone(); }, 2500);
 }
 function buildArrive(){
-  var W = L.W, H = L.H, k = .52 * H / 305; S.k = k; S.c = {box:1, rib:2, bow:1}; stage.style.background = "#efe6d6 url(fused/paper.webp) center/cover";
-  S.pre = Promise.all(["body", "lid", "band", "bow"].map(function(n){ var im = new Image(); im.src = "d/" + n + ".webp"; return im.decode ? im.decode().catch(function(){}) : Promise.resolve(); })); (window.onShow || function(f){ f(); })(function(){ S.pre.then(function(){ later(pickArrive, 150); }); later(function(){ window.segDone && segDone(); }, 6800); later(function(){ window.wsp && wsp("主包是文科生，这次是全程靠AI来vibe coding 做的，照片和字都能换成你们自己的~"); }, 2900); });
+  var W = L.W, H = L.H, k = .52 * H / 305; S.k = k; S.c = {box:1, rib:2, bow:1}; stage.style.background = "#efe6d6 url(assets/shared-artwork/paper.webp) center/cover";
+  S.pre = Promise.all(["body", "lid", "band", "bow"].map(function(n){ var im = new Image(); im.src = "assets/photos-and-gifts/" + n + ".webp"; return im.decode ? im.decode().catch(function(){}) : Promise.resolve(); })); (window.onShow || function(f){ f(); })(function(){ S.pre.then(function(){ later(pickArrive, 150); }); later(function(){ window.segDone && segDone(); }, 6800); later(function(){ window.wsp && wsp("主包是文科生，这次是全程靠AI来vibe coding 做的，照片和字都能换成你们自己的~"); }, 2900); });
 }
 /* ===== 最后：礼物到门口 ===== */
 function buildDoor(){
@@ -959,7 +959,7 @@ function buildDoor(){
   var ox = W * .3 - 318 * k, oy = H * .9 - 524 * k, p = boxGroup(stage, k, ox, oy); p.g.style.zIndex = 3; applyPick(p, S.c);
   var b = M.body, lb = el("div", "", stage); lb.innerHTML = "收件人：今天的寿星<br><small style='font-size:.75em;color:#8a6a50'>备注：你亲手挑的</small>";
   lb.style.cssText = "position:absolute;z-index:4;left:" + (ox + (b[0] + b[2] * .12) * k) + "px;top:" + (oy + (b[1] + b[3] * .55) * k) + "px;background:#fffaf0;border:1px solid #d8c8b0;padding:.35em .7em;font:700 " + H * .032 + "px/1.35 var(--ui);color:#4a3626;transform:rotate(-4deg);box-shadow:0 2px 5px rgba(0,0,0,.14)";
-  var dr = el("div", "", stage); dr.style.cssText = "position:absolute;z-index:10;left:0;top:0;width:" + W * .62 + "px;height:" + H + "px;background:#c99b66 url(o/kraft.webp) center/cover;box-shadow:8px 0 20px rgba(60,35,10,.35);transform-origin:0 50%;backface-visibility:hidden";
+  var dr = el("div", "", stage); dr.style.cssText = "position:absolute;z-index:10;left:0;top:0;width:" + W * .62 + "px;height:" + H + "px;background:#c99b66 url(assets/gift-envelope/kraft.webp) center/cover;box-shadow:8px 0 20px rgba(60,35,10,.35);transform-origin:0 50%;backface-visibility:hidden";
   dr.innerHTML = '<i style="position:absolute;inset:7% 9% 52% 9%;border:3px solid rgba(90,55,25,.3);border-radius:4px"></i><i style="position:absolute;inset:53% 9% 6% 9%;border:3px solid rgba(90,55,25,.3);border-radius:4px"></i><b style="position:absolute;right:5%;top:50%;width:' + H * .05 + 'px;height:' + H * .05 + 'px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff3c8,#c9a24a 60%,#8a6a2a);box-shadow:0 3px 6px rgba(0,0,0,.3)"></b>';
   S.dr = dr;
   later(function(){ tone(1320, 1320, .35, .25); later(function(){ tone(990, 990, .5, .25); }, 260); S.ding = cap("叮咚——", W * .67, H * .22, H * .1); }, 400);
@@ -975,7 +975,7 @@ function giftDoor(){
   later(function(){ cap("生日快乐。", W * .64, H * .58, H * .065); }, 2000);
 }
 function pickArrive(){   /* 网站最后：礼物到了 */
-  var W = L.W, H = L.H, dk = el("div", "", stage); dk.style.cssText = "position:absolute;inset:0;z-index:30;background:#efe6d6 url(fused/paper.webp) center/cover";
+  var W = L.W, H = L.H, dk = el("div", "", stage); dk.style.cssText = "position:absolute;inset:0;z-index:30;background:#efe6d6 url(assets/shared-artwork/paper.webp) center/cover";
   dk.animate([{opacity:0}, {opacity:1}], {duration:500, fill:"forwards"});
   tone(1320, 1320, .35, .25); later(function(){ tone(990, 990, .5, .25); }, 260);
   var t = cap("叮咚——<br>你的礼物到了", W * .58, H * .2, H * .08); t.style.zIndex = 35;
@@ -987,7 +987,7 @@ function pickArrive(){   /* 网站最后：礼物到了 */
 /* ===== ⑨ 小时候的合影 ===== */
 
 /* ===== 合影：两张方形拍立得（可各自上传），拼成一张宽幅拍立得 ===== */
-var PH = [(window.CFG && CFG.kidA) || "d/pA.webp", (window.CFG && CFG.kidB) || "d/pB.webp"], HAT = ["d/hatA.webp", "d/hatB.webp"], HATA = [212 / 294, 202 / 322];
+var PH = [(window.CFG && CFG.kidA) || "assets/photos-and-gifts/pA.webp", (window.CFG && CFG.kidB) || "assets/photos-and-gifts/pB.webp"], HAT = ["assets/photos-and-gifts/hatA.webp", "assets/photos-and-gifts/hatB.webp"], HATA = [212 / 294, 202 / 322];
 var POLB = [[83, 655, 547, 690], [630, 655, 547, 690]];
 M.doodles[6][0] -= 80; M.doodles[7][0] -= 80;
 function polEl(j, k, gx, gy){
@@ -998,8 +998,8 @@ function polEl(j, k, gx, gy){
 }
 function loadI(u){ return new Promise(function(r){ var i = new Image(); i.onload = function(){ r(i); }; i.onerror = function(){ r(null); }; i.src = u; }); }
 function kidsWallImg(){
-  var me = S; me.wall = "d/wall.webp";
-  Promise.all(PH.concat(HAT).concat(M.doodles.map(function(b, i){ return "d/dd" + i + ".webp"; })).map(loadI)).then(function(a){
+  var me = S; me.wall = "assets/photos-and-gifts/wall.webp";
+  Promise.all(PH.concat(HAT).concat(M.doodles.map(function(b, i){ return "assets/photos-and-gifts/dd" + i + ".webp"; })).map(loadI)).then(function(a){
     function paint(g){
     M.doodles.forEach(function(b, i){ if (a[4 + i]) g.drawImage(a[4 + i], b[0], b[1], b[2], b[3]); });
     var x0 = 61, y0 = 633, x1 = 1199, y1 = 1367, pts = [], st = 16, j;
@@ -1069,7 +1069,7 @@ function kidsWall(){ setTimeout(function(){ window.segDone&&segDone(); }, 3600);
     [S.kl, S.kr].concat(S.dds, [S.say]).forEach(function(e){ if (e) e.animate([{opacity:1}, {opacity:0}], {duration:500, fill:"forwards"}); });
     var ph = H * .94, pw = ph * .49, px = W * .5 - pw / 2, py = H * .03, f = "-apple-system,'SF Pro Display','PingFang SC','Helvetica Neue',sans-serif";
     var fr = el("div", "", stage); fr.style.cssText = "position:absolute;z-index:30;left:" + px + "px;top:" + py + "px;width:" + pw + "px;height:" + ph + "px;border-radius:" + pw * .17 + "px;background:#1a1a1a;padding:" + pw * .032 + "px;box-shadow:0 24px 48px rgba(0,0,0,.35),inset 0 0 0 2px #555";
-    var sc = el("div", "", fr); sc.style.cssText = "position:relative;width:100%;height:100%;border-radius:" + pw * .14 + "px;overflow:hidden;background:" + M.babbg + " url(" + (S.wall || "d/wall.webp") + ") center/cover;color:#fff;font-family:" + f + ";text-align:center";
+    var sc = el("div", "", fr); sc.style.cssText = "position:relative;width:100%;height:100%;border-radius:" + pw * .14 + "px;overflow:hidden;background:" + M.babbg + " url(" + (S.wall || "assets/photos-and-gifts/wall.webp") + ") center/cover;color:#fff;font-family:" + f + ";text-align:center";
     var di = el("div", "", sc); di.style.cssText = "position:absolute;left:50%;top:" + pw * .03 + "px;transform:translateX(-50%);width:" + pw * .3 + "px;height:" + pw * .085 + "px;border-radius:999px;background:#000";
     var tint = el("div", "", sc); tint.style.cssText = "position:absolute;inset:0;background:linear-gradient(rgba(0,0,0,.28),rgba(0,0,0,0) 30%,rgba(0,0,0,0) 70%,rgba(0,0,0,.25))";
     var dt = el("div", "", sc); dt.textContent = (function(){ var d = new Date(); return (d.getMonth() + 1) + "月" + d.getDate() + "日 星期" + "日一二三四五六".charAt(d.getDay()); })(); dt.style.cssText = "position:absolute;left:0;right:0;top:" + ph * .085 + "px;font-size:" + pw * .055 + "px;font-weight:600;text-shadow:0 1px 6px rgba(0,0,0,.35)";
@@ -1092,7 +1092,7 @@ var CAL = [["3 号", "第一次约会", "三十八度的夏天，我们分一根
 function buildCal(){
   var W = L.W, H = L.H, C = M.cal, cr = C.crop; stage.style.background = "#cfc9c2";
   var k = H * .98 / cr[3], ox = W * .05 - cr[0] * k, oy = H * .01 - cr[1] * k; S.k = k; S.ox = ox; S.oy = oy;
-  var b = el("img", "", stage); b.src = "d/cal_base.webp"; b.alt = "生日活动日程"; b.style.left = (ox + cr[0] * k) + "px"; b.style.top = (oy + cr[1] * k) + "px"; b.style.width = cr[2] * k + "px"; b.style.height = cr[3] * k + "px"; b.style.zIndex = 1;
+  var b = el("img", "", stage); b.src = "assets/photos-and-gifts/cal_base.webp"; b.alt = "生日活动日程"; b.style.left = (ox + cr[0] * k) + "px"; b.style.top = (oy + cr[1] * k) + "px"; b.style.width = cr[2] * k + "px"; b.style.height = cr[3] * k + "px"; b.style.zIndex = 1;
   function tx(x, y, html, fs, css){ var e = el("div", "", stage); e.innerHTML = html; e.style.cssText = "position:absolute;z-index:3;white-space:nowrap;line-height:1;left:" + (ox + x * k) + "px;top:" + (oy + y * k) + "px;font-size:" + fs * k + "px;" + (css || ""); return e; }
   var dr = "color:#7c1f27;font-family:-apple-system,'PingFang SC','Helvetica Neue',Arial,sans-serif;";
   tx(88, 117, "A-ZHE calendar", 33, dr + "font-weight:300;letter-spacing:-.01em");
@@ -1105,7 +1105,7 @@ function buildCal(){
     var win = el("div", "", e); win.style.cssText = "position:absolute;inset:0;background:#fbf7f2;box-shadow:inset 3px 3px 8px rgba(80,20,20,.25);display:flex;align-items:center;justify-content:center;flex-direction:column;color:#9b2a30;font-family:var(--hand);font-size:" + d[3] * k * .2 + "px;line-height:1.1";
     win.innerHTML = "<span style='display:block;width:56%;aspect-ratio:1;background:#f2d6d4;border-radius:3px;margin-bottom:6%'></span>" + CAL[i][0].replace(" 号", "");
     var fl = el("div", "", e); fl.style.cssText = "position:absolute;inset:0;transform-origin:0 50%;transform-style:preserve-3d";
-    var fr = el("img", "", fl); fr.src = "d/door" + i + ".webp"; fr.alt = CAL[i][0]; fr.style.cssText += ";left:0;top:0;width:100%;height:100%;backface-visibility:hidden";
+    var fr = el("img", "", fl); fr.src = "assets/photos-and-gifts/door" + i + ".webp"; fr.alt = CAL[i][0]; fr.style.cssText += ";left:0;top:0;width:100%;height:100%;backface-visibility:hidden";
     var bk = el("div", "", fl); bk.style.cssText = "position:absolute;inset:0;background:linear-gradient(90deg,#efe9e3,#fbf8f4);transform:rotateY(180deg);backface-visibility:hidden;box-shadow:0 2px 6px rgba(0,0,0,.18)";
     if (i === 1 || i === 4) { var n = el("div", "", fl); n.textContent = i === 1 ? "10" : "6"; n.style.cssText = "position:absolute;left:12%;top:6%;color:#fff;font-family:'Arial Rounded MT Bold','Helvetica Rounded',Arial,sans-serif;font-weight:700;font-size:" + d[3] * k * .42 + "px;line-height:1;backface-visibility:hidden"; }
     return {e:e, fl:fl, d:d, i:i, open:false};

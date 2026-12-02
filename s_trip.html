@@ -1,9 +1,9 @@
 <!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <!--CFG--><style>html,body{touch-action:none;overscroll-behavior:none}</style><script>(function(){var A=window.AudioContext||window.webkitAudioContext;if(!A)return;var L=[];function W(o){try{var P=window.parent;if(P!==window&&P.__AC0){L.push(P.__AC0);return P.__AC0}}catch(e){}var c=o?new A(o):new A();L.push(c);return c}W.prototype=A.prototype;window.AudioContext=window.webkitAudioContext=W;function r(){L.forEach(function(c){if(c.state==="suspended")c.resume().catch(function(){})})}["pointerdown","touchstart","touchend","mousedown","keydown","click"].forEach(function(e){window.addEventListener(e,r,true)});setInterval(r,500);})();</script><script>window.CFG=window.CFG||{};(function(){try{var P=AudioNode.prototype,oc=P.connect,M=new WeakMap();P.connect=function(d){if(d&&typeof AudioDestinationNode!=='undefined'&&d instanceof AudioDestinationNode){var c=d.context,m=M.get(c);if(!m){m=c.createGain();m.gain.value=3.5;var k=c.createDynamicsCompressor();k.threshold.value=-16;k.knee.value=6;k.ratio.value=14;k.attack.value=.002;k.release.value=.15;var ws=c.createWaveShaper(),cv=new Float32Array(1024);for(var i=0;i<1024;i++){var x=i/511.5-1;cv[i]=Math.tanh(1.3*x)/Math.tanh(1.3);}ws.curve=cv;oc.call(m,k);oc.call(k,ws);oc.call(ws,d);M.set(c,m);}if(this!==m){var a=[].slice.call(arguments);a[0]=m;return oc.apply(this,a);}}return oc.apply(this,arguments);};}catch(e){}})();window.__shown=!(window.parent!==window&&(/[?&]pre=1/.test(location.search)||(window.CFG&&CFG._pre)));window.__sq=[];(function(){var R=0.8,st=window.setTimeout;window.setTimeout=function(f,d){var a=[].slice.call(arguments);a[1]=(+d||0)*R;return st.apply(window,a);};var an=Element.prototype.animate;Element.prototype.animate=function(){var x=an.apply(this,arguments);try{x.playbackRate=1/R;}catch(e){}return x;};})();window.progVis=function(v){try{if(window.parent!==window)parent.postMessage({prog:v},'*')}catch(e){}};window.wsp=function(t,ms){if(!/敲可爱/.test(t))return;if(window.parent===window)return;window.onShow(function(){try{parent.postMessage({wsp:t,ms:ms||0},'*')}catch(e){}});};window.onShow=function(f){if(window.__shown)setTimeout(f,0);else window.__sq.push(f);};addEventListener('message',function(e){if(e.data&&e.data.show&&!window.__shown){window.__shown=true;window.__sq.splice(0).forEach(function(f){try{f()}catch(x){}});}});if(window.parent!==window){document.documentElement.classList.add('embed');window.segDone=function(){if(window.__sd)return;window.__sd=1;try{parent.postMessage({segdone:1},'*')}catch(e){}};try{Object.defineProperty(window,'innerHeight',{configurable:true,get:function(){return document.documentElement.clientHeight+600;}});}catch(e){}}</script>
-<style>.embed body{padding:0!important;margin:0!important;background:#000!important;overflow:hidden}.embed .bar,.embed h1,.embed h2,.embed .tip,.embed #tabs,.embed [role=group],.embed .prog2,.embed .titles,.embed .covers{display:none!important}.embed .wrap{max-width:none!important;gap:0!important;margin:0!important;padding:0!important}.embed .stage{border-radius:0!important;box-shadow:none!important;max-height:none!important}.embed *{cursor:url(f15/hand2.webp) 23 1,pointer!important}</style></head><body>
+<style>.embed body{padding:0!important;margin:0!important;background:#000!important;overflow:hidden}.embed .bar,.embed h1,.embed h2,.embed .tip,.embed #tabs,.embed [role=group],.embed .prog2,.embed .titles,.embed .covers{display:none!important}.embed .wrap{max-width:none!important;gap:0!important;margin:0!important;padding:0!important}.embed .stage{border-radius:0!important;box-shadow:none!important;max-height:none!important}.embed *{cursor:url(assets/shared-sounds-and-cursor/hand2.webp) 23 1,pointer!important}</style></head><body>
 <title>旅行环节结尾</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<link rel="stylesheet" href="fonts/lc.css" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="assets/fonts/lc.css" media="print" onload="this.media='all'">
 <style>
 /* 上面一排两个版本切换和重来；下面一块 16:9 横屏舞台（世界地图），外框跟随明暗 */
 :root{
@@ -37,7 +37,7 @@ button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 .veil.on{opacity:1}
 
 /* 回忆卡 */
-.memo{position:absolute;z-index:50;border-radius:8px;background:#f6efe2 url(fused/paper.webp) center/cover;box-shadow:inset 0 0 0 7px #f3e8cd,inset 0 0 0 8px rgba(120,92,52,.22),0 22px 50px rgba(0,0,0,.38)}
+.memo{position:absolute;z-index:50;border-radius:8px;background:#f6efe2 url(assets/shared-artwork/paper.webp) center/cover;box-shadow:inset 0 0 0 7px #f3e8cd,inset 0 0 0 8px rgba(120,92,52,.22),0 22px 50px rgba(0,0,0,.38)}
 .memo::before{content:"";position:absolute;left:50%;top:-1.2%;width:3.2%;aspect-ratio:1;margin-left:-1.6%;border-radius:50%;background:radial-gradient(circle at 35% 35%,#ff9c8c,#d23c2c 55%,#8f1f15);box-shadow:0 3px 4px rgba(0,0,0,.35);z-index:5}
 .memo .txt{position:absolute;left:54%;top:20%;width:39%;color:#3b3027;font-family:var(--hand)}
 .memo .txt .c{display:block;line-height:1.1;white-space:nowrap}
@@ -71,7 +71,7 @@ button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 .pcorner{position:absolute;z-index:45;filter:drop-shadow(0 6px 10px rgba(0,0,0,.4))}
 .pcorner .cnt{position:absolute;right:-12%;top:-8%;min-width:1.7em;height:1.7em;border-radius:999px;background:#e0442c;color:#fff;font-family:var(--ui);font-weight:700;display:grid;place-items:center;font-size:var(--cf,12px);box-shadow:0 2px 6px rgba(0,0,0,.35)}
 .pbook{position:absolute;z-index:55;perspective:1800px}
-.ppage{position:absolute;top:0;height:100%;background:#efe7d3 url('e/paper.webp');background-size:220px;border-radius:3px;overflow:hidden}
+.ppage{position:absolute;top:0;height:100%;background:#efe7d3 url('assets/travel-map/paper.webp');background-size:220px;border-radius:3px;overflow:hidden}
 .ppage::after{content:"";position:absolute;inset:0;pointer-events:none}
 .ppage.r::after{background:linear-gradient(90deg,rgba(80,60,30,.25),rgba(80,60,30,0) 10%)}
 .ppage.l::after{background:linear-gradient(270deg,rgba(80,60,30,.25),rgba(80,60,30,0) 10%)}
@@ -124,15 +124,15 @@ var M = {"passport": [237, 320], "boarding": [666, 278], "seam": 498, "ticket": 
 var MW = 735, MH = 490;
 var B_START = {x:617, y:203, name:"出发 · 上海", cls:"home up"};
 var B_TRIPS = [
-  {x:674, y:360, cls:"lft", city:"悉尼", code:"SYD", d:"2023.12", ink:"#2d4a8a", l:"海边看了一整场日落，又在秋千上荡到天黑。", seg:"M617 203 Q712 262 674 360", g:["url(ph/m1.webp) center/cover", "url(ph/m2.webp) center/cover", "url(ph/m3.webp) center/cover"], o:["l", "l", "p"]},
-  {x:413, y:349, cls:"", city:"开普敦", code:"CPT", d:"2024.03", ink:"#2f6b4f", l:"爬山爬到起了雾，最后在雪山前比了一个心。", seg:"M674 360 Q545 432 413 349", g:["url(ph/m4.webp) center/cover", "url(ph/m5.webp) center/cover", "url(ph/m6.webp) center/cover"], o:["p", "l", "p"]},
-  {x:369, y:157, cls:"up", city:"巴黎", code:"CDG", d:"2024.10", ink:"#7a3a8a", l:"租了一辆小摩托，沿着湖边骑了一下午。", seg:"M413 349 Q318 262 369 157", g:["url(ph/m7.webp) center/cover", "url(ph/m8.webp) center/cover", "url(ph/m9.webp) center/cover"], o:["p", "p", "p"]},
-  {x:217, y:177, cls:"up", city:"纽约", code:"JFK", d:"2025.05", ink:"#b8322a", l:"秋天的公园里坐了一下午，晚上又找了家小酒馆。", seg:"M369 157 Q292 98 217 177", g:["url(ph/m10.webp) center/cover", "url(ph/m11.webp) center/cover", "url(ph/m12.webp) center/cover"], o:["p", "l", "p"]}
+  {x:674, y:360, cls:"lft", city:"悉尼", code:"SYD", d:"2023.12", ink:"#2d4a8a", l:"海边看了一整场日落，又在秋千上荡到天黑。", seg:"M617 203 Q712 262 674 360", g:["url(assets/sample-photos/m1.webp) center/cover", "url(assets/sample-photos/m2.webp) center/cover", "url(assets/sample-photos/m3.webp) center/cover"], o:["l", "l", "p"]},
+  {x:413, y:349, cls:"", city:"开普敦", code:"CPT", d:"2024.03", ink:"#2f6b4f", l:"爬山爬到起了雾，最后在雪山前比了一个心。", seg:"M674 360 Q545 432 413 349", g:["url(assets/sample-photos/m4.webp) center/cover", "url(assets/sample-photos/m5.webp) center/cover", "url(assets/sample-photos/m6.webp) center/cover"], o:["p", "l", "p"]},
+  {x:369, y:157, cls:"up", city:"巴黎", code:"CDG", d:"2024.10", ink:"#7a3a8a", l:"租了一辆小摩托，沿着湖边骑了一下午。", seg:"M413 349 Q318 262 369 157", g:["url(assets/sample-photos/m7.webp) center/cover", "url(assets/sample-photos/m8.webp) center/cover", "url(assets/sample-photos/m9.webp) center/cover"], o:["p", "p", "p"]},
+  {x:217, y:177, cls:"up", city:"纽约", code:"JFK", d:"2025.05", ink:"#b8322a", l:"秋天的公园里坐了一下午，晚上又找了家小酒馆。", seg:"M369 157 Q292 98 217 177", g:["url(assets/sample-photos/m10.webp) center/cover", "url(assets/sample-photos/m11.webp) center/cover", "url(assets/sample-photos/m12.webp) center/cover"], o:["p", "l", "p"]}
 ];
 (function(){ var c = window.CFG && CFG.trip;
   /* 配置台算好了每一站在地图上的坐标（按真实经纬度），这里只负责连线 */
   if (!c || !c.stops || !c.stops.length) { window.__LAST = "M217 177 C330 40 610 20 840 150"; return; }
-  if (c.map === "china") { MW = 1104; MH = 621; window.__MAP = "e/china.webp"; window.__HC = {x:290, y:520, k:3.4}; window.__PEAK = .3; window.__Z0 = 1.45; }   /* 中国地图：镜头一直放大跟着飞机走，不留大片空边 */
+  if (c.map === "china") { MW = 1104; MH = 621; window.__MAP = "assets/travel-map/china.webp"; window.__HC = {x:290, y:520, k:3.4}; window.__PEAK = .3; window.__Z0 = 1.45; }   /* 中国地图：镜头一直放大跟着飞机走，不留大片空边 */
   B_START = {x:c.home.x, y:c.home.y, name:"出发 · " + c.home.name, cls:"home up"};
   var INK = ["#2d4a8a", "#2f6b4f", "#7a3a8a", "#b8322a"], base = B_TRIPS, out = [], prev = [B_START.x, B_START.y];
   c.stops.forEach(function(x, i){ var b = base[i % 4], mx = (prev[0] + x.x) / 2, my = (prev[1] + x.y) / 2, dx = x.x - prev[0], dy = x.y - prev[1], s2 = (i % 2 ? -1 : 1) * .24;
@@ -266,7 +266,7 @@ function buildMap(){
   L.mk = mk; L.mx = 0; L.my = (L.H - mh) / 2; L.mw = L.W; L.mh = mh;
   S.cam = {s:1, tx:0, ty:0}; S.next = 0; (window.onShow || function(f){ f(); })(function(){ var wd = S.world; if (!wd) return; wd.animate([{transform:"scale(1.3)", filter:"blur(5px) brightness(1.08)"}, {transform:"scale(1.3)", filter:"blur(5px) brightness(1.08)", offset:.35}, {transform:Z0 > 1 ? camCalc(Z0, B_START.x, B_START.y, L.W / 2, L.H / 2).tf : "none", filter:"none"}], {duration:1700, easing:"cubic-bezier(.4,0,.2,1)"}); var ov = el("div", "", stage); ov.innerHTML = "下一卷，<br>去更远的地方拍。"; ov.style.cssText = "position:absolute;z-index:96;left:50%;top:50%;transform:translate(-50%,-50%);pointer-events:none;text-align:center;font-family:var(--hand),cursive;font-size:" + L.H * .085 + "px;line-height:1.3;color:#4a3626;background:rgba(255,250,242,.62);padding:.35em .9em;border-radius:.4em;white-space:nowrap"; ov.animate([{opacity:0}, {opacity:1, offset:.2}, {opacity:1, offset:.7}, {opacity:0}], {duration:1700, fill:"forwards"}).onfinish = function(){ ov.remove(); }; setTimeout(function(){ window.wsp && wsp("这是我最喜欢的部分：我们想有一天能携手去旅行世界"); }, 1800); }); S.phase = "ready"; S.stamps = [];
   var world = el("div", "world", stage); world.style.left = L.mx + "px"; world.style.top = L.my + "px"; world.style.width = L.mw + "px"; world.style.height = L.mh + "px"; S.world = world;
-  var map = el("img", "", world); map.alt = "世界地图"; map.src = window.__MAP || "e/world.webp"; map.style.cssText += ";left:0;top:0;width:100%;height:100%";
+  var map = el("img", "", world); map.alt = "世界地图"; map.src = window.__MAP || "assets/travel-map/world.webp"; map.style.cssText += ";left:0;top:0;width:100%;height:100%";
   var NS = "http://www.w3.org/2000/svg", svg = document.createElementNS(NS, "svg");
   svg.setAttribute("viewBox", "0 0 " + MW + " " + MH); svg.style.cssText = "position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none";
   svg.innerHTML = "<defs></defs>"; world.appendChild(svg); S.svg = svg;
@@ -274,7 +274,7 @@ function buildMap(){
   pin(B_START.x, B_START.y, "", B_START.cls);
   S.pins = B_TRIPS.map(function(t){ return pin(t.x, t.y, "", t.cls); });
   var pb = M.plane, pw = 82;
-  var pl = el("img", "", world); pl.alt = "小飞机"; pl.src = "e/plane.webp"; pl.style.width = pw * mk + "px"; pl.style.height = pw * pb[3] / pb[2] * mk + "px";
+  var pl = el("img", "", world); pl.alt = "小飞机"; pl.src = "assets/travel-map/plane.webp"; pl.style.width = pw * mk + "px"; pl.style.height = pw * pb[3] / pb[2] * mk + "px";
   pl.style.left = (-pw * mk / 2) + "px"; pl.style.top = (-pw * pb[3] / pb[2] * mk / 2) + "px"; pl.style.zIndex = 20; S.plane = pl;
   placePlane(B_START.x, B_START.y, 60, 0);
   if (Z0 > 1) setCam(Z0, B_START.x, B_START.y, L.W / 2, L.H / 2);
@@ -285,7 +285,7 @@ function buildMap(){
   if (cur === "passport") {
     var ph = L.H * .2, pw2 = ph * M.passport[0] / M.passport[1];
     var pc = el("div", "pcorner", stage); pc.style.width = pw2 + "px"; pc.style.height = ph + "px"; pc.style.right = (L.W * .03) + "px"; pc.style.bottom = (L.H * .05) + "px"; pc.style.transform = "rotate(-7deg)";
-    var ci = el("img", "", pc); ci.alt = "护照"; ci.src = "e/passport.webp"; ci.style.cssText += ";left:0;top:0;width:100%;height:100%;border-radius:3px";
+    var ci = el("img", "", pc); ci.alt = "护照"; ci.src = "assets/travel-map/passport.webp"; ci.style.cssText += ";left:0;top:0;width:100%;height:100%;border-radius:3px";
     ci.style.zIndex = 2; S.pc = pc; S.pcw = pw2; S.pch = ph;
   }
 }
@@ -350,7 +350,7 @@ function flyNext(){
 var SLOT = [[.0, -14], [.07, -5], [.13, 4], [.19, 12]];
 function ticketEl(parent, t, w){
   var h = w * M.ticket[1] / M.ticket[0], e = el("div", "tk", parent); e.style.width = w + "px"; e.style.height = h + "px";
-  var im = el("img", "", e); im.alt = ""; im.src = "e/ticket.webp";
+  var im = el("img", "", e); im.alt = ""; im.src = "assets/travel-map/ticket.webp";
   var c = el("div", "tc", e); c.textContent = t.code; c.style.fontSize = h * .2 + "px";
   var n = el("div", "tn", e); n.textContent = t.city; n.style.fontSize = h * .15 + "px";
   return e;
@@ -398,7 +398,7 @@ function openPassport(){
   var tks = el("div", "pticks", book); tks.style.left = pw + "px"; tks.style.width = pw + "px";
   S.stamps.forEach(function(t, i){ tuck(tks, i, pw); });
   var leaf = el("div", "pleaf", book); leaf.style.left = pw + "px"; leaf.style.width = pw + "px"; leaf.style.zIndex = 3;
-  var fr = el("div", "pface", leaf); var ci = el("img", "", fr); ci.alt = "护照"; ci.src = "e/passport.webp"; ci.style.cssText += ";left:0;top:0;width:100%;height:100%";
+  var fr = el("div", "pface", leaf); var ci = el("img", "", fr); ci.alt = "护照"; ci.src = "assets/travel-map/passport.webp"; ci.style.cssText += ";left:0;top:0;width:100%;height:100%";
   var bk = el("div", "pface back ppage l", leaf); bk.style.position = "absolute"; bk.style.left = "0"; bk.style.width = "100%";
   var t1 = el("div", "ttl", bk); t1.textContent = "入境记录  ENTRIES"; t1.style.fontSize = ph * .035 + "px";
   var sz = pw * .4, pos = [[.08, .2], [.52, .22], [.1, .56], [.52, .58]];
@@ -435,7 +435,7 @@ function buildPass(){
   var seam = M.seam * k, fs = bh * .085;
   function part(clip){
     var p = el("div", "bpart", bp); p.style.clipPath = clip;
-    var im = el("img", "", p); im.alt = ""; im.src = "e/boarding.webp";
+    var im = el("img", "", p); im.alt = ""; im.src = "assets/travel-map/boarding.webp";
     var band = el("div", "band", p); band.textContent = "BOARDING PASS  登机牌"; band.style.left = 24 * k + "px"; band.style.top = 24 * k + "px"; band.style.fontSize = fs * .62 + "px";
     var bd2 = el("div", "band", p); bd2.textContent = "ONE WAY →"; bd2.style.left = (M.seam + 24) * k + "px"; bd2.style.top = 24 * k + "px"; bd2.style.fontSize = fs * .55 + "px";
     function f(x, y, label, val, size){ var e = el("div", "f", p); e.style.left = x * k + "px"; e.style.top = y * k + "px"; e.style.fontSize = (size || fs) + "px"; e.innerHTML = "<b></b><span></span>"; e.querySelector("b").textContent = label; e.querySelector("span").textContent = val; return e; }

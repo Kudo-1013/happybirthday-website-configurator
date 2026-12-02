@@ -1,6 +1,6 @@
 <!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <title>给你的一封信 · 生日网站配置台</title>
-<link rel="stylesheet" href="fonts/lc.css" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="assets/fonts/lc.css" media="print" onload="this.media='all'">
 <meta name="claude:viewport-fit-sides" content="cover">
 <style>
 /* 布局：上面是 16:9 的实时预览（手机上吸顶），下面是当前这一关的配置卡片，底部固定「上一关 / 下一关」；电脑上左右两栏 */
@@ -39,7 +39,7 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,.tile:focus-visi
 .stagecol{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);padding-bottom:8px;min-width:0}
 .pv{position:relative;width:100%;aspect-ratio:16/9;max-width:100%;background:var(--stage);border-radius:10px;overflow:hidden;box-shadow:0 6px 18px var(--shade)}
 .pv.dim::after{content:"这一关已关闭";position:absolute;inset:0;display:grid;place-items:center;background:rgba(15,17,21,.72);color:#fff;font-weight:600;z-index:40}
-.still{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#efe7da url(fused/paper.webp);z-index:30}
+.still{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#efe7da url(assets/shared-artwork/paper.webp);z-index:30}
 .seg2{display:flex;gap:8px;flex-wrap:wrap}
 .seg2 .btn[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
 .pvbar{display:flex;gap:8px;align-items:center;margin-top:8px;flex-wrap:wrap}
@@ -256,7 +256,7 @@ function cropOut(rec, im, asp, w){ var r = srcRect(rec, asp), c = canvas(w, w / 
 var MPI = {};
 function loadScript(src){ return new Promise(function(res, rej){ var s = document.createElement("script"); s.src = src; s.onload = res; s.onerror = rej; document.head.appendChild(s); }); }
 var MPQ = Promise.resolve();
-function mp(kind){ if (!MPI[kind]) MPI[kind] = MPQ = MPQ.catch(function(){}).then(function(){ window.Module = undefined; return loadScript("mp/" + (kind === "ss" ? "selfie_segmentation" : "face_detection") + ".js"); }).then(function(){ var opt = {locateFile:function(f){ return "mp/" + f + (/\.(binarypb|tflite)$/.test(f) ? ".wasm" : ""); }}, o = kind === "ss" ? new SelfieSegmentation(opt) : new FaceDetection(opt); o.setOptions(kind === "ss" ? {modelSelection:0} : {model:"short", minDetectionConfidence:.4}); return o.initialize().then(function(){ window.Module = undefined; return o; }); }); return MPI[kind]; }
+function mp(kind){ if (!MPI[kind]) MPI[kind] = MPQ = MPQ.catch(function(){}).then(function(){ window.Module = undefined; return loadScript("assets/mediapipe/" + (kind === "ss" ? "selfie_segmentation" : "face_detection") + ".js"); }).then(function(){ var opt = {locateFile:function(f){ return "assets/mediapipe/" + f + (/\.(binarypb|tflite)$/.test(f) ? ".wasm" : ""); }}, o = kind === "ss" ? new SelfieSegmentation(opt) : new FaceDetection(opt); o.setOptions(kind === "ss" ? {modelSelection:0} : {model:"short", minDetectionConfidence:.4}); return o.initialize().then(function(){ window.Module = undefined; return o; }); }); return MPI[kind]; }
 function soft(p, ms){ return Promise.race([p, new Promise(function(r){ setTimeout(function(){ r(null); }, ms); })]).catch(function(){ return null; }); }
 function segment(im){ return soft(mp("ss").then(function(s){ return new Promise(function(res){ s.onResults(function(r){ var k = Math.min(1, 512 / Math.max(im.naturalWidth, im.naturalHeight)), c = canvas(im.naturalWidth * k, im.naturalHeight * k), g = c.getContext("2d"); g.drawImage(r.segmentationMask, 0, 0, c.width, c.height);
   var d = g.getImageData(0, 0, c.width, c.height), p = d.data, opaque = true, i; for (i = 3; i < p.length; i += 4) if (p[i] < 250) { opaque = false; break; } if (opaque) { for (i = 0; i < p.length; i += 4) p[i + 3] = p[i]; g.putImageData(d, 0, 0); } res(c); }); s.send({image:im}); }); }), 25000); }
@@ -277,7 +277,7 @@ function outlined(pc){ var W = 420, H = 734, pad = 30, s = Math.min((W - 2 * pad
 function framed(im){ var W = 420, H = 734, pad = 34, s = Math.min((W - 2 * pad) / im.naturalWidth, (H - 2 * pad) / im.naturalHeight), w = im.naturalWidth * s, hh = im.naturalHeight * s, x = (W - w) / 2, y = (H - hh) / 2, out = canvas(W, H), g = out.getContext("2d");
   g.fillStyle = "#fbf9f4"; g.fillRect(x - 12, y - 12, w + 24, hh + 24); g.drawImage(im, x, y, w, hh); return out.toDataURL("image/png"); }
 var FM = null;
-function faceSlot(){ if (!FM) FM = loadImage("d/facemask.webp").then(function(m){ var c = canvas(m.naturalWidth, m.naturalHeight); c.getContext("2d").drawImage(m, 0, 0); var b = alphaBox(c); if (!b || b.area > .96) return {cx:.5, cy:.52, w:.6}; return {cx:b.x + b.w / 2, cy:b.y + b.h / 2, w:b.w}; }).catch(function(){ return {cx:.5, cy:.52, w:.6}; }); return FM; }
+function faceSlot(){ if (!FM) FM = loadImage("assets/photos-and-gifts/facemask.webp").then(function(m){ var c = canvas(m.naturalWidth, m.naturalHeight); c.getContext("2d").drawImage(m, 0, 0); var b = alphaBox(c); if (!b || b.area > .96) return {cx:.5, cy:.52, w:.6}; return {cx:b.x + b.w / 2, cy:b.y + b.h / 2, w:b.w}; }).catch(function(){ return {cx:.5, cy:.52, w:.6}; }); return FM; }
 /* 眼睛在裁好的方形照片里的位置（0~1）；没找到眼睛就不给墨镜 */
 function eyesOut(rec){ rec.eo = null; if (!rec.eyes) return; var r = srcRect(rec, 1), e = rec.eyes.map(function(p){ return [(p[0] - r[0]) / r[2], (p[1] - r[1]) / r[3]]; });
   if (e.every(function(p){ return p[0] > .03 && p[0] < .97 && p[1] > .03 && p[1] < .97; })) rec.eo = e; }
@@ -349,7 +349,7 @@ function wallCfg(){
   var L = IMG.kidL, R = IMG.kidR; if (!L && !R) return Promise.resolve(null);
   var key = "wall|" + (L ? L.out.length + ":" + L.cx + L.cy + L.z : "") + "|" + (R ? R.out.length + ":" + R.cx + R.cy + R.z : ""); if (derived[key]) return Promise.resolve(derived[key]);
   var DD = [[0, 9, 419, 496], [936, 102, 320, 491], [628, 176, 291, 287], [431, 239, 194, 186], [647, 409, 59, 144], [513, 432, 133, 125], [0, 516, 257, 264], [0, 804, 221, 231], [32, 1520, 398, 284], [931, 1541, 160, 101], [495, 1674, 312, 274], [929, 1683, 189, 140]];
-  var srcs = DD.map(function(_, i){ return "d/dd" + i + ".webp"; }).concat([L ? L.out : "d/kidL.webp", R ? R.out : "d/kidR.webp"]);
+  var srcs = DD.map(function(_, i){ return "assets/photos-and-gifts/dd" + i + ".webp"; }).concat([L ? L.out : "assets/photos-and-gifts/kidL.webp", R ? R.out : "assets/photos-and-gifts/kidR.webp"]);
   return Promise.all(srcs.map(loadImage)).then(function(im){ var k = 580 / 1268, c = canvas(580, 900), g = c.getContext("2d"); g.fillStyle = "#fefcfd"; g.fillRect(0, 0, 580, 900);
     DD.forEach(function(b, i){ g.drawImage(im[i], b[0] * k, b[1] * k, b[2] * k, b[3] * k); });
     g.drawImage(im[12], 9 * k, 458 * k, 625 * k, 1092 * k); g.drawImage(im[13], 634 * k, 458 * k, 625 * k, 1092 * k);
@@ -376,7 +376,7 @@ function cfgFor(seg){
 var CITIES = null, DEFT = {world:["悉尼", "开普敦", "巴黎", "纽约", "东京", "里约", "开罗", "温哥华"], china:["北京", "成都", "厦门", "三亚", "西安", "哈尔滨", "拉萨", "大理"], rail:["成都", "东京", "大理", "厦门"]};
 var FALL = {world:[[151.2, -33.9], [18.4, -33.9], [2.35, 48.86], [-74, 40.7], [139.7, 35.7], [-43.2, -22.9], [31.2, 30.04], [-123.1, 49.3]], china:[[116.4, 39.9], [104.07, 30.67], [118.08, 24.48], [109.51, 18.25], [108.94, 34.34], [126.64, 45.76], [91.11, 29.65], [100.23, 25.6]]};
 var TRIPMAX = {world:8, china:8, rail:4};
-function loadCities(){ if (!CITIES) CITIES = fetch("geo/cities.json").then(function(r){ return r.json(); }).catch(function(){ return {}; }); return CITIES; }
+function loadCities(){ if (!CITIES) CITIES = fetch("assets/city-coordinates/cities.json").then(function(r){ return r.json(); }).catch(function(){ return {}; }); return CITIES; }
 function geoFind(C, name, map){ var n = clean(name).trim(); if (!n) return null; var v = C[n] || C[n.replace(/[市县区]$/, "")] || C[n.toLowerCase()]; if (!v) return null; if (map === "china" && !v[2]) return null; return v; }
 function proj(map, v){
   if (map === "china") { var f = Math.PI / 180, n = .576986, C = 1.309083, r = Math.sqrt(C - 2 * n * Math.sin(v[1] * f)) / n, th = n * (v[0] - 105) * f, X = r * Math.sin(th), Y = -r * Math.cos(th);

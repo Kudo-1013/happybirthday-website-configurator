@@ -1,9 +1,9 @@
 <!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <!--CFG--><style>html,body{touch-action:none;overscroll-behavior:none}</style><script>(function(){var A=window.AudioContext||window.webkitAudioContext;if(!A)return;var L=[];function W(o){try{var P=window.parent;if(P!==window&&P.__AC0){L.push(P.__AC0);return P.__AC0}}catch(e){}var c=o?new A(o):new A();L.push(c);return c}W.prototype=A.prototype;window.AudioContext=window.webkitAudioContext=W;function r(){L.forEach(function(c){if(c.state==="suspended")c.resume().catch(function(){})})}["pointerdown","touchstart","touchend","mousedown","keydown","click"].forEach(function(e){window.addEventListener(e,r,true)});setInterval(r,500);})();</script><script>window.CFG=window.CFG||{};(function(){try{var P=AudioNode.prototype,oc=P.connect,M=new WeakMap();P.connect=function(d){if(d&&typeof AudioDestinationNode!=='undefined'&&d instanceof AudioDestinationNode){var c=d.context,m=M.get(c);if(!m){m=c.createGain();m.gain.value=3.5;var k=c.createDynamicsCompressor();k.threshold.value=-16;k.knee.value=6;k.ratio.value=14;k.attack.value=.002;k.release.value=.15;var ws=c.createWaveShaper(),cv=new Float32Array(1024);for(var i=0;i<1024;i++){var x=i/511.5-1;cv[i]=Math.tanh(1.3*x)/Math.tanh(1.3);}ws.curve=cv;oc.call(m,k);oc.call(k,ws);oc.call(ws,d);M.set(c,m);}if(this!==m){var a=[].slice.call(arguments);a[0]=m;return oc.apply(this,a);}}return oc.apply(this,arguments);};}catch(e){}})();window.__shown=!(window.parent!==window&&(/[?&]pre=1/.test(location.search)||(window.CFG&&CFG._pre)));window.__sq=[];(function(){var R=0.8,st=window.setTimeout;window.setTimeout=function(f,d){var a=[].slice.call(arguments);a[1]=(+d||0)*R;return st.apply(window,a);};var an=Element.prototype.animate;Element.prototype.animate=function(){var x=an.apply(this,arguments);try{x.playbackRate=1/R;}catch(e){}return x;};})();window.progVis=function(v){try{if(window.parent!==window)parent.postMessage({prog:v},'*')}catch(e){}};window.wsp=function(t,ms){if(!/敲可爱/.test(t))return;if(window.parent===window)return;window.onShow(function(){try{parent.postMessage({wsp:t,ms:ms||0},'*')}catch(e){}});};window.onShow=function(f){if(window.__shown)setTimeout(f,0);else window.__sq.push(f);};addEventListener('message',function(e){if(e.data&&e.data.show&&!window.__shown){window.__shown=true;window.__sq.splice(0).forEach(function(f){try{f()}catch(x){}});}});if(window.parent!==window){document.documentElement.classList.add('embed');window.segDone=function(){if(window.__sd)return;window.__sd=1;try{parent.postMessage({segdone:1},'*')}catch(e){}};try{Object.defineProperty(window,'innerHeight',{configurable:true,get:function(){return document.documentElement.clientHeight+600;}});}catch(e){}}</script>
-<style>.embed body{padding:0!important;margin:0!important;background:#000!important;overflow:hidden}.embed .bar,.embed h1,.embed h2,.embed .tip,.embed #tabs,.embed [role=group],.embed .prog2,.embed .titles,.embed .covers{display:none!important}.embed .wrap{max-width:none!important;gap:0!important;margin:0!important;padding:0!important}.embed .stage{border-radius:0!important;box-shadow:none!important;max-height:none!important}.embed *{cursor:url(f15/hand2.webp) 23 1,pointer!important}</style></head><body>
+<style>.embed body{padding:0!important;margin:0!important;background:#000!important;overflow:hidden}.embed .bar,.embed h1,.embed h2,.embed .tip,.embed #tabs,.embed [role=group],.embed .prog2,.embed .titles,.embed .covers{display:none!important}.embed .wrap{max-width:none!important;gap:0!important;margin:0!important;padding:0!important}.embed .stage{border-radius:0!important;box-shadow:none!important;max-height:none!important}.embed *{cursor:url(assets/shared-sounds-and-cursor/hand2.webp) 23 1,pointer!important}</style></head><body>
 <title>第三环节 · 拉胶卷</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<link rel="stylesheet" href="fonts/lc.css" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="assets/fonts/lc.css" media="print" onload="this.media='all'">
 <style>
 /* 上面一排标题和重来；下面一块 16:9 横屏舞台（固定的米色纸），外框跟随明暗 */
 :root{
@@ -28,7 +28,7 @@ button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 .holder{width:100%;display:flex;justify-content:center}
 
 /* ---------- 舞台 ---------- */
-.stage{position:relative;overflow:hidden;isolation:isolate;border-radius:10px;background:#ece6dc url('f/paper.webp') repeat;background-size:var(--tile,300px);color:#2a2622;box-shadow:0 12px 30px rgba(0,0,0,.14);-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;touch-action:none;cursor:grab}
+.stage{position:relative;overflow:hidden;isolation:isolate;border-radius:10px;background:#ece6dc url('assets/filmstrip/paper.webp') repeat;background-size:var(--tile,300px);color:#2a2622;box-shadow:0 12px 30px rgba(0,0,0,.14);-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;touch-action:none;cursor:grab}
 .stage.drag{cursor:grabbing}
 .stage img{-webkit-user-drag:none;pointer-events:none}
 .title,.end{position:absolute;margin:0;font-family:var(--hand);color:#2a2622;line-height:1.2;z-index:5;transition:opacity .6s}
@@ -37,7 +37,7 @@ button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 .can{position:absolute;z-index:10;filter:drop-shadow(0 6px 8px rgba(60,40,20,.18));opacity:0;transform-origin:70% 60%}
 .film{position:absolute;overflow:hidden;z-index:6}
 .tape{position:absolute;left:0;top:0;will-change:transform;filter:drop-shadow(0 4px 5px rgba(50,35,20,.16))}
-.strip{position:absolute;left:0;top:0;background-image:url('f/strip.webp');background-repeat:repeat-x}
+.strip{position:absolute;left:0;top:0;background-image:url('assets/filmstrip/strip.webp');background-repeat:repeat-x}
 .leader{position:absolute;top:0}
 .win{position:absolute;overflow:hidden;border-radius:3px;background:#1d1a17;box-shadow:inset 0 0 0 1px rgba(0,0,0,.35)}
 .ph{position:absolute;inset:0;background:var(--g);filter:sepia(1) saturate(1.7) hue-rotate(-8deg) brightness(.34) contrast(.78) blur(1.2px)}
@@ -66,9 +66,9 @@ button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 <script>
 var M3 = {"can": [152, 215, 339, 540], "hint": [83, 97, 352, 39], "tile": {"w": 448, "h": 416, "win": [20, 64, 408, 293]}, "tail": {"w": 252, "h": 416}, "leader": {"w": 416, "h": 416}, "chev": {"w": 85, "h": 39}};
 var FR = [
-  {d:"第一次见面 · 朋友的生日局", t:"那天你捧着小蛋糕笑得最大声，我就记住你了。", g:"url(ph/f1.webp) center/cover"},
-  {d:"第一次约会 · 美术馆", t:"你站得笔直，我比了个耶，那时候还不太熟。", g:"url(ph/f2.webp) center/cover"},
-  {d:"下雨天 · 只有一把伞", t:"伞一直往我这边歪，你的半边肩膀全湿了。", g:"url(ph/f3.webp) center/cover"},
+  {d:"第一次见面 · 朋友的生日局", t:"那天你捧着小蛋糕笑得最大声，我就记住你了。", g:"url(assets/sample-photos/f1.webp) center/cover"},
+  {d:"第一次约会 · 美术馆", t:"你站得笔直，我比了个耶，那时候还不太熟。", g:"url(assets/sample-photos/f2.webp) center/cover"},
+  {d:"下雨天 · 只有一把伞", t:"伞一直往我这边歪，你的半边肩膀全湿了。", g:"url(assets/sample-photos/f3.webp) center/cover"},
   {d:"明天 · ？", t:"这一格还空着，等我们一起去拍。", g:"linear-gradient(#f3eee5,#e9e2d6)", blank:true}
 ];
 (function(){ document.head.insertAdjacentHTML("beforeend", "<style>.cap{text-align:center}</style>"); var f = window.CFG && CFG.film; if (!f) return; var blankF = FR[FR.length - 1], base = FR.slice(0, 3), out = []; f.forEach(function(c, i){ var b = base[i]; if (c && c.img) out.push({d:"", t:c.t || "", g:"url(" + c.img + ") center/cover", user:1}); else if (b) { if (c && c.t) { b.d = ""; b.t = c.t; b.user = 1; } out.push(b); } }); while (out.length < 3) out.push(base[out.length]); out.push(blankF); FR = out; })();
@@ -154,7 +154,7 @@ function reset(){
   S.film = el("div", "film", stage);
   S.tape = el("div", "tape", S.film);
   S.strip = el("div", "strip", S.tape);
-  S.leader = el("img", "leader", S.tape); S.leader.alt = ""; S.leader.src = "f/leader.webp";
+  S.leader = el("img", "leader", S.tape); S.leader.alt = ""; S.leader.src = "assets/filmstrip/leader.webp";
   for (var j = 0; j <= N; j++) {                       /* j=0 是罐子里多出来的空白格 */
     var wn = el("div", "win", S.tape), ph = el("div", "ph", wn), i = N - j;
     if (j > 0) {
@@ -171,9 +171,9 @@ function reset(){
     cp.querySelector(".d").textContent = FR[i2].d; cp.querySelector(".t").textContent = FR[i2].t;
     S.caps.push(cp);
   }
-  S.can = el("img", "can", stage); S.can.alt = "胶卷罐"; S.can.src = "f/can.webp";
+  S.can = el("img", "can", stage); S.can.alt = "胶卷罐"; S.can.src = "assets/filmstrip/can.webp";
   S.hint = el("div", "hint", stage);
-  S.hint.innerHTML = '<span>往右拉</span><img alt="" src="f/chev.webp">';
+  S.hint.innerHTML = '<span>往右拉</span><img alt="" src="assets/filmstrip/chev.webp">';
   measure();
   intro();
 }

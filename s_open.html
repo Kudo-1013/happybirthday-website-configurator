@@ -1,9 +1,9 @@
-<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="fonts/zk.css" media="print" onload="this.media='all'"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="assets/fonts/zk.css" media="print" onload="this.media='all'"><meta name="viewport" content="width=device-width,initial-scale=1">
 <!--CFG--><style>html,body{touch-action:none;overscroll-behavior:none}</style><script>(function(){var A=window.AudioContext||window.webkitAudioContext;if(!A)return;var L=[];function W(o){try{var P=window.parent;if(P!==window&&P.__AC0){L.push(P.__AC0);return P.__AC0}}catch(e){}var c=o?new A(o):new A();L.push(c);return c}W.prototype=A.prototype;window.AudioContext=window.webkitAudioContext=W;function r(){L.forEach(function(c){if(c.state==="suspended")c.resume().catch(function(){})})}["pointerdown","touchstart","touchend","mousedown","keydown","click"].forEach(function(e){window.addEventListener(e,r,true)});setInterval(r,500);})();</script><script>window.CFG=window.CFG||{};(function(){try{var P=AudioNode.prototype,oc=P.connect,M=new WeakMap();P.connect=function(d){if(d&&typeof AudioDestinationNode!=='undefined'&&d instanceof AudioDestinationNode){var c=d.context,m=M.get(c);if(!m){m=c.createGain();m.gain.value=3.5;var k=c.createDynamicsCompressor();k.threshold.value=-16;k.knee.value=6;k.ratio.value=14;k.attack.value=.002;k.release.value=.15;var ws=c.createWaveShaper(),cv=new Float32Array(1024);for(var i=0;i<1024;i++){var x=i/511.5-1;cv[i]=Math.tanh(1.3*x)/Math.tanh(1.3);}ws.curve=cv;oc.call(m,k);oc.call(k,ws);oc.call(ws,d);M.set(c,m);}if(this!==m){var a=[].slice.call(arguments);a[0]=m;return oc.apply(this,a);}}return oc.apply(this,arguments);};}catch(e){}})();window.__shown=!(window.parent!==window&&(/[?&]pre=1/.test(location.search)||(window.CFG&&CFG._pre)));window.__sq=[];(function(){var R=0.8,st=window.setTimeout;window.setTimeout=function(f,d){var a=[].slice.call(arguments);a[1]=(+d||0)*R;return st.apply(window,a);};var an=Element.prototype.animate;Element.prototype.animate=function(){var x=an.apply(this,arguments);try{x.playbackRate=1/R;}catch(e){}return x;};})();window.progVis=function(v){try{if(window.parent!==window)parent.postMessage({prog:v},'*')}catch(e){}};window.wsp=function(t,ms){if(!/敲可爱/.test(t))return;if(window.parent===window)return;window.onShow(function(){try{parent.postMessage({wsp:t,ms:ms||0},'*')}catch(e){}});};window.onShow=function(f){if(window.__shown)setTimeout(f,0);else window.__sq.push(f);};addEventListener('message',function(e){if(e.data&&e.data.show&&!window.__shown){window.__shown=true;window.__sq.splice(0).forEach(function(f){try{f()}catch(x){}});}});if(window.parent!==window){document.documentElement.classList.add('embed');window.segDone=function(){if(window.__sd)return;window.__sd=1;try{parent.postMessage({segdone:1},'*')}catch(e){}};try{Object.defineProperty(window,'innerHeight',{configurable:true,get:function(){return document.documentElement.clientHeight+600;}});}catch(e){}}</script>
-<style>.embed body{padding:0!important;margin:0!important;background:#000!important;overflow:hidden}.embed .bar,.embed h1,.embed h2,.embed .tip,.embed #tabs,.embed [role=group],.embed .prog2,.embed .titles,.embed .covers{display:none!important}.embed .wrap{max-width:none!important;gap:0!important;margin:0!important;padding:0!important}.embed .stage{border-radius:0!important;box-shadow:none!important;max-height:none!important}.embed *{cursor:url(f15/hand2.webp) 23 1,pointer!important}</style></head><body>
+<style>.embed body{padding:0!important;margin:0!important;background:#000!important;overflow:hidden}.embed .bar,.embed h1,.embed h2,.embed .tip,.embed #tabs,.embed [role=group],.embed .prog2,.embed .titles,.embed .covers{display:none!important}.embed .wrap{max-width:none!important;gap:0!important;margin:0!important;padding:0!important}.embed .stage{border-radius:0!important;box-shadow:none!important;max-height:none!important}.embed *{cursor:url(assets/shared-sounds-and-cursor/hand2.webp) 23 1,pointer!important}</style></head><body>
 <title>融合版生日封面</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<link rel="stylesheet" href="fonts/lc.css" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="assets/fonts/lc.css" media="print" onload="this.media='all'">
 <style>
 /* 布局：上面一排切封面和重播，下面一块 16:9 横屏舞台，像电脑全屏录屏。舞台里是固定的纸面世界，页面外框跟随明暗 */
 :root{
@@ -94,7 +94,7 @@ button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 @media (prefers-reduced-motion: reduce){
   *,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important}
 }
-.stage{cursor:url(f15/hand2.webp) 23 1,pointer}
+.stage{cursor:url(assets/shared-sounds-and-cursor/hand2.webp) 23 1,pointer}
 .gate{position:absolute;inset:0;z-index:70}
 .lay2{position:absolute;inset:0}
 .half2{position:absolute;inset:0;will-change:transform}
@@ -133,9 +133,9 @@ button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 (function(){
 "use strict";
 /* 每张封面：原图上的拼贴块（贴上来的顺序）、蜡烛火苗的位置。坐标都是原图像素（675×1200） */
-var COVERS = [ { src:"", off:"", paper:"fused/paper.webp", tile:[300,300], layers:[], flames:[] } ];
+var COVERS = [ { src:"", off:"", paper:"assets/shared-artwork/paper.webp", tile:[300,300], layers:[], flames:[] } ];
   /* ===== 通用封面：用户照片 → 拍立得相纸 / 拍立得相机；数字按年龄拼 ===== */
-  var CC = (window.CFG && CFG.cover) || {}, PHOTO = CC.photo || "d/cover_def.webp", FR = CC.frame || "party", AGE = String(CC.age || 21);
+  var CC = (window.CFG && CFG.cover) || {}, PHOTO = CC.photo || "assets/photos-and-gifts/cover_def.webp", FR = CC.frame || "party", AGE = String(CC.age || 21);
   var DGA = {"0":.8188, "1":.6563, "2":.7806, "3":.689, "4":1.0068, "5":.8522, "6":.7175, "7":.8179, "8":.7342, "9":.7868};
   var CK = {w:637, h:691, wk:[[.3477,.0883],[.387,.1172],[.4529,.0883],[.5055,.0912],[.5447,.0868],[.617,.1071]]};
   var CAMI = {w:406, h:276, scr:[30, 88, 196, 147]}, CAKE = [127, 744, 420, 420 * 691 / 637];
@@ -147,7 +147,7 @@ var COVERS = [ { src:"", off:"", paper:"fused/paper.webp", tile:[300,300], layer
   async function makeFrame(ph){
     var S2 = 2, ar = Math.max(.75, Math.min(1.34, ph.naturalWidth / ph.naturalHeight));
     if (FR === "cam") {
-      var cam = await loadImg("cam/camera.webp"), w = 410, h = w * CAMI.h / CAMI.w, cv = canvas(w * S2, h * S2), g = cv.getContext("2d"), k = w * S2 / CAMI.w, sc = CAMI.scr;
+      var cam = await loadImg("assets/camera/camera.webp"), w = 410, h = w * CAMI.h / CAMI.w, cv = canvas(w * S2, h * S2), g = cv.getContext("2d"), k = w * S2 / CAMI.w, sc = CAMI.scr;
       coverFit(g, ph, sc[0] * k, sc[1] * k, sc[2] * k, sc[3] * k); g.drawImage(cam, 0, 0, w * S2, h * S2);
       return {url: await blobURL(cv), b:[337 - w / 2, 560, w, h]};
     }
@@ -163,23 +163,23 @@ var COVERS = [ { src:"", off:"", paper:"fused/paper.webp", tile:[300,300], layer
     var d = AGE.replace(/\D/g, "").slice(0, 3).split(""); if (!d.length) d = ["2", "1"];
     var n = d.length, cxs = n === 1 ? [175] : n === 2 ? [170, 512] : [118, 337, 556];
     return d.map(function(ch, i){ var h = n === 3 ? 330 : (i ? 440 : 420), w = h * DGA[ch], x = Math.max(6, Math.min(669 - w, cxs[i] - w / 2));
-      return {n:"num" + i, src:"n/P" + ch + ".webp", b:[x, n === 3 ? 420 : (i ? 374 : 392), w, h], a:"slap", z:2}; });
+      return {n:"num" + i, src:"assets/wish-cake/P" + ch + ".webp", b:[x, n === 3 ? 420 : (i ? 374 : 392), w, h], a:"slap", z:2}; });
   }
   /* ===== 相机封面的几种风格：贴纸都从参考图里抠出来，数字是银色铝膜气球 ===== */
   var DGS = {"0":.7688, "1":.5417, "2":.788, "3":.7688, "4":.7628, "5":.694, "6":.7215, "7":.7613, "8":.7352, "9":.7238};
   var CAM2 = {w:624, h:410, scr:[35, 126, 312, 236]};
-  var STYS = {"party":{"dg":"top","hat":0,"L":[["k/flags.webp",120,-26,724,0,2],["k/starGoldBig.webp",24,92,80,-10,2],["k/crown.webp",806,126,126,10,3],["k/starDenim.webp",44,276,92,-12,3],["k/starNavy.webp",880,352,54,8,3],["DIG",0,0,0,0,3],["CAM",150,468,660,-3,5],["k/hatY.webp",106,378,116,-20,6],["k/fav.webp",754,386,196,7,6],["k/starBlue.webp",52,660,64,10,4],["k/starGold.webp",886,668,50,0,4],["k/starRed.webp",752,792,100,-8,6],["CAKE",294,800,372,0,7],["d/hatB.webp",26,930,128,-22,6],["d/hatA.webp",142,968,104,14,6],["k/starFelt.webp",70,1086,86,-6,7],["k/starDoodle.webp",22,1150,46,0,7],["k/cupcake.webp",700,988,84,4,8],["k/heart.webp",804,1060,100,8,6],["k/starGoldBig.webp",858,926,58,12,5]],"w":960,"dh":290},"silver":{"dg":"top","hat":0,"L":[["k/hbs.webp",96,52,484,0,2],["k/star4.webp",26,40,66,-8,3],["k/disco.webp",552,14,112,6,3],["k/bear.webp",548,196,124,4,6],["DIG",0,0,0,0,4],["CAM",68,478,540,-3,5],["k/cstar.webp",22,420,128,-14,6],["k/bow.webp",22,728,170,-6,6],["k/cstar2.webp",532,738,108,10,6],["CAKE",158,806,360,0,7],["k/heart.webp",560,1066,98,8,6],["k/star4.webp",40,1010,52,12,6]]},"flags":{"dg":"top","hat":1,"L":[["k/flags.webp",18,-6,640,0,2],["k/starF1.webp",28,318,72,-10,2],["k/starF2.webp",570,322,80,12,2],["DIG",0,0,0,0,3],["CAM",76,522,526,-6,5],["k/cstar.webp",50,478,110,-8,6],["k/star4.webp",62,800,70,-18,6],["k/cstar2.webp",522,792,104,12,6],["CAKE",168,828,340,0,7],["k/starF1.webp",18,940,70,8,4],["k/starF2.webp",586,986,70,-6,4],["k/starF1.webp",70,1140,40,0,4]]},"disco":{"dg":"cake","hat":0,"L":[["k/disco.webp",-46,-34,214,-8,2],["k/discoR.webp",522,4,168,6,2],["k/hbk.webp",132,98,420,-2,3],["k/heartK.webp",584,246,74,12,3],["k/star4.webp",132,262,62,-6,3],["k/starRed.webp",216,26,60,10,3],["CAM",56,388,566,0,5],["k/cstar.webp",470,330,96,14,6],["k/cstar2.webp",20,690,92,-14,6],["DIG",0,0,0,0,6],["CAKE",160,812,356,0,7],["k/star4.webp",318,770,46,8,8],["k/cheart.webp",556,1110,84,-8,8]]},"zine":{"dg":"cake","hat":0,"L":[["fused/bunting.webp",0,0,675,0,2],["fused/happy.webp",160,168,317,-2,3],["fused/birthday.webp",178,232,317,1,3],["k/crown.webp",512,150,128,10,3],["k/starDenim.webp",26,170,86,-12,3],["k/starGold.webp",112,270,50,0,3],["CAM",70,388,540,4,5],["k/hatY.webp",70,300,96,-18,6],["k/fav.webp",470,316,170,6,6],["k/starRed.webp",540,700,84,-8,6],["k/starBlue.webp",30,742,64,10,6],["DIG",0,0,0,0,6],["CAKE",160,812,356,0,7],["k/cupcake.webp",586,1036,64,4,8],["k/starDoodle.webp",40,1110,66,0,8]]}};
+  var STYS = {"party":{"dg":"top","hat":0,"L":[["assets/birthday-stickers/flags.webp",120,-26,724,0,2],["assets/birthday-stickers/starGoldBig.webp",24,92,80,-10,2],["assets/birthday-stickers/crown.webp",806,126,126,10,3],["assets/birthday-stickers/starDenim.webp",44,276,92,-12,3],["assets/birthday-stickers/starNavy.webp",880,352,54,8,3],["DIG",0,0,0,0,3],["CAM",150,468,660,-3,5],["assets/birthday-stickers/hatY.webp",106,378,116,-20,6],["assets/birthday-stickers/fav.webp",754,386,196,7,6],["assets/birthday-stickers/starBlue.webp",52,660,64,10,4],["assets/birthday-stickers/starGold.webp",886,668,50,0,4],["assets/birthday-stickers/starRed.webp",752,792,100,-8,6],["CAKE",294,800,372,0,7],["assets/photos-and-gifts/hatB.webp",26,930,128,-22,6],["assets/photos-and-gifts/hatA.webp",142,968,104,14,6],["assets/birthday-stickers/starFelt.webp",70,1086,86,-6,7],["assets/birthday-stickers/starDoodle.webp",22,1150,46,0,7],["assets/birthday-stickers/cupcake.webp",700,988,84,4,8],["assets/birthday-stickers/heart.webp",804,1060,100,8,6],["assets/birthday-stickers/starGoldBig.webp",858,926,58,12,5]],"w":960,"dh":290},"silver":{"dg":"top","hat":0,"L":[["assets/birthday-stickers/hbs.webp",96,52,484,0,2],["assets/birthday-stickers/star4.webp",26,40,66,-8,3],["assets/birthday-stickers/disco.webp",552,14,112,6,3],["assets/birthday-stickers/bear.webp",548,196,124,4,6],["DIG",0,0,0,0,4],["CAM",68,478,540,-3,5],["assets/birthday-stickers/cstar.webp",22,420,128,-14,6],["assets/birthday-stickers/bow.webp",22,728,170,-6,6],["assets/birthday-stickers/cstar2.webp",532,738,108,10,6],["CAKE",158,806,360,0,7],["assets/birthday-stickers/heart.webp",560,1066,98,8,6],["assets/birthday-stickers/star4.webp",40,1010,52,12,6]]},"flags":{"dg":"top","hat":1,"L":[["assets/birthday-stickers/flags.webp",18,-6,640,0,2],["assets/birthday-stickers/starF1.webp",28,318,72,-10,2],["assets/birthday-stickers/starF2.webp",570,322,80,12,2],["DIG",0,0,0,0,3],["CAM",76,522,526,-6,5],["assets/birthday-stickers/cstar.webp",50,478,110,-8,6],["assets/birthday-stickers/star4.webp",62,800,70,-18,6],["assets/birthday-stickers/cstar2.webp",522,792,104,12,6],["CAKE",168,828,340,0,7],["assets/birthday-stickers/starF1.webp",18,940,70,8,4],["assets/birthday-stickers/starF2.webp",586,986,70,-6,4],["assets/birthday-stickers/starF1.webp",70,1140,40,0,4]]},"disco":{"dg":"cake","hat":0,"L":[["assets/birthday-stickers/disco.webp",-46,-34,214,-8,2],["assets/birthday-stickers/discoR.webp",522,4,168,6,2],["assets/birthday-stickers/hbk.webp",132,98,420,-2,3],["assets/birthday-stickers/heartK.webp",584,246,74,12,3],["assets/birthday-stickers/star4.webp",132,262,62,-6,3],["assets/birthday-stickers/starRed.webp",216,26,60,10,3],["CAM",56,388,566,0,5],["assets/birthday-stickers/cstar.webp",470,330,96,14,6],["assets/birthday-stickers/cstar2.webp",20,690,92,-14,6],["DIG",0,0,0,0,6],["CAKE",160,812,356,0,7],["assets/birthday-stickers/star4.webp",318,770,46,8,8],["assets/birthday-stickers/cheart.webp",556,1110,84,-8,8]]},"zine":{"dg":"cake","hat":0,"L":[["assets/shared-artwork/bunting.webp",0,0,675,0,2],["assets/shared-artwork/happy.webp",160,168,317,-2,3],["assets/shared-artwork/birthday.webp",178,232,317,1,3],["assets/birthday-stickers/crown.webp",512,150,128,10,3],["assets/birthday-stickers/starDenim.webp",26,170,86,-12,3],["assets/birthday-stickers/starGold.webp",112,270,50,0,3],["CAM",70,388,540,4,5],["assets/birthday-stickers/hatY.webp",70,300,96,-18,6],["assets/birthday-stickers/fav.webp",470,316,170,6,6],["assets/birthday-stickers/starRed.webp",540,700,84,-8,6],["assets/birthday-stickers/starBlue.webp",30,742,64,10,6],["DIG",0,0,0,0,6],["CAKE",160,812,356,0,7],["assets/birthday-stickers/cupcake.webp",586,1036,64,4,8],["assets/birthday-stickers/starDoodle.webp",40,1110,66,0,8]]}};
   if (FR === "cam") FR = "silver";
   if (STYS[FR] && STYS[FR].w) window.__IW = STYS[FR].w;   /* 新版画布更宽，把左边空着的地方也用上 */
   function camFrame(ph, w){ var S2 = 2, h = w * CAM2.h / CAM2.w, cv = canvas(w * S2, h * S2), g = cv.getContext("2d"), k = w * S2 / CAM2.w, sc = CAM2.scr;
-    return loadImg("k/cam.webp").then(function(cam){ coverFit(g, ph, sc[0] * k, sc[1] * k, sc[2] * k, sc[3] * k); g.drawImage(cam, 0, 0, w * S2, h * S2); return blobURL(cv); }).then(function(u){ return {url:u, h:h}; }); }
+    return loadImg("assets/birthday-stickers/cam.webp").then(function(cam){ coverFit(g, ph, sc[0] * k, sc[1] * k, sc[2] * k, sc[3] * k); g.drawImage(cam, 0, 0, w * S2, h * S2); return blobURL(cv); }).then(function(u){ return {url:u, h:h}; }); }
   function balloonDigits(v, cam, z){
     var d = AGE.replace(/\D/g, "").slice(0, 3).split(""); if (!d.length) d = ["2", "1"]; var n = d.length, out = [], i, h, w;
     if (v.dg === "top") { h = (v.dh || 270) * (n < 3 ? 1 : .74) * (v.hat ? .93 : 1); var y = cam[2] - h * .7, gap = -14, ws = d.map(function(c){ return h * DGS[c]; }), tot = ws.reduce(function(a, b){ return a + b; }, 0) + gap * (n - 1), x = cam[1] + cam[3] / 2 - tot / 2, rots = n > 1 ? [-7, 6, -4] : [-4];
-      for (i = 0; i < n; i++) { out.push({n:"num" + i, src:"n/S" + d[i] + ".webp", b:[x, y + (i % 2) * 10, ws[i], h], r:rots[i], a:"slap", z:z}); x += ws[i] + gap; }
-      if (v.hat) { var f = out[0].b; out.push({n:"hat", src:"d/hatA.webp", b:[f[0] + f[2] * .3, f[1] - 112, 90, 90 * 294 / 212], r:-14, a:"pop", z:z + 1}); }
+      for (i = 0; i < n; i++) { out.push({n:"num" + i, src:"assets/wish-cake/S" + d[i] + ".webp", b:[x, y + (i % 2) * 10, ws[i], h], r:rots[i], a:"slap", z:z}); x += ws[i] + gap; }
+      if (v.hat) { var f = out[0].b; out.push({n:"hat", src:"assets/photos-and-gifts/hatA.webp", b:[f[0] + f[2] * .3, f[1] - 112, 90, 90 * 294 / 212], r:-14, a:"pop", z:z + 1}); }
     } else { h = n < 3 ? 300 : 215; var cx = n === 1 ? [520] : n === 2 ? [118, 560] : [85, 195, 590], rr = n === 3 ? [-9, -4, 8] : [-9, 8];
-      for (i = 0; i < n; i++) { w = h * DGS[d[i]]; out.push({n:"num" + i, src:"n/S" + d[i] + ".webp", b:[cx[i] - w / 2, 1180 - h, w, h], r:rr[i], a:"slap", z:z}); } }
+      for (i = 0; i < n; i++) { w = h * DGS[d[i]]; out.push({n:"num" + i, src:"assets/wish-cake/S" + d[i] + ".webp", b:[cx[i] - w / 2, 1180 - h, w, h], r:rr[i], a:"slap", z:z}); } }
     return out;
   }
   async function prepareV(c, v, ph){
@@ -187,7 +187,7 @@ var COVERS = [ { src:"", off:"", paper:"fused/paper.webp", tile:[300,300], layer
     for (i = 0; i < v.L.length; i++) { t = v.L[i]; var z = Math.round(t[5] * 2);
       if (t[0] === "DIG") { ls = ls.concat(balloonDigits(v, cam, z)); continue; }
       if (t[0] === "CAM") { var fr = await camFrame(ph, t[3]); ls.push({n:"frame", src:fr.url, b:[t[1], t[2], t[3], fr.h], r:t[4], a:"slap", z:z}); continue; }
-      if (t[0] === "CAKE") { ls.push({n:"cake", src:"n/cake.webp", b:[t[1], t[2], t[3], t[3] * CK.h / CK.w], r:0, a:"up", z:z}); continue; }
+      if (t[0] === "CAKE") { ls.push({n:"cake", src:"assets/wish-cake/cake.webp", b:[t[1], t[2], t[3], t[3] * CK.h / CK.w], r:0, a:"up", z:z}); continue; }
       var im = await loadImg(t[0]); ls.push({n:"s" + i, src:t[0], b:[t[1], t[2], t[3], t[3] * im.naturalHeight / im.naturalWidth], r:t[4], a:/bunting|flags/.test(t[0]) ? "drop" : /hb|happy|birthday/.test(t[0]) ? "slap" : "pop", z:z}); }
     c.layers = ls; var ck = ls.filter(function(p){ return p.n === "cake"; })[0].b;
     c.flames = CK.wk.map(function(k){ var x = ck[0] + k[0] * ck[2], y = ck[1] + k[1] * ck[3]; return [x - 6.5, y - 24, 13, 23, x, y]; });
@@ -197,14 +197,14 @@ var COVERS = [ { src:"", off:"", paper:"fused/paper.webp", tile:[300,300], layer
     c.src = c.off = await blobURL(cv);
   }
   async function prepare(){
-    var c = COVERS[0], ph; try { ph = await loadImg(PHOTO); } catch (e) { ph = await loadImg("d/cover_def.webp"); }
+    var c = COVERS[0], ph; try { ph = await loadImg(PHOTO); } catch (e) { ph = await loadImg("assets/photos-and-gifts/cover_def.webp"); }
     if (STYS[FR]) return prepareV(c, STYS[FR], ph);
     var fr = await makeFrame(ph);
     c.layers = [{n:"bunting",b:[0,0,675,135],a:"drop",z:1},{n:"happy",b:[177,175,317,68],a:"slap",z:1},{n:"birthday",b:[177,237,317,73],a:"slap",z:1}]
-      .concat(digitLayers(), [{n:"frame",src:fr.url,b:fr.b,a:"slap",z:3},{n:"cake",src:"n/cake.webp",b:CAKE,a:"up",z:5}]);
+      .concat(digitLayers(), [{n:"frame",src:fr.url,b:fr.b,a:"slap",z:3},{n:"cake",src:"assets/wish-cake/cake.webp",b:CAKE,a:"up",z:5}]);
     c.flames = CK.wk.map(function(k){ var x = CAKE[0] + k[0] * CAKE[2], y = CAKE[1] + k[1] * CAKE[3]; return [x - 6.5, y - 24, 13, 23, x, y]; });
     var cv = canvas(IW, IH), g = cv.getContext("2d"), ls = c.layers.slice().sort(function(a, b){ return a.z - b.z; });
-    for (var q = 0; q < ls.length; q++) { var p = ls[q], im = await loadImg(p.src || ("fused/" + p.n + ".webp")); g.drawImage(im, p.b[0], p.b[1], p.b[2], p.b[3]); }
+    for (var q = 0; q < ls.length; q++) { var p = ls[q], im = await loadImg(p.src || ("assets/shared-artwork/" + p.n + ".webp")); g.drawImage(im, p.b[0], p.b[1], p.b[2], p.b[3]); }
     g.fillStyle = "#2b1b12"; c.flames.forEach(function(f){ g.fillRect(f[4] - 1.2, f[5] - 6, 2.4, 6.5); });
     c.src = c.off = await blobURL(cv);
   }
@@ -256,7 +256,7 @@ function build(){
   art.appendChild(base);
   c.layers.forEach(function(p){
     var img = document.createElement("img");
-    img.className = "pc lay " + p.a; img.alt = ""; img.draggable = false; img.src = p.src || ("fused/" + p.n + ".webp"); img.dataset.n = p.n;
+    img.className = "pc lay " + p.a; img.alt = ""; img.draggable = false; img.src = p.src || ("assets/shared-artwork/" + p.n + ".webp"); img.dataset.n = p.n;
     img.style.left = pct(p.b[0], IW); img.style.top = pct(p.b[1], IH); img.style.width = pct(p.b[2], IW); img.style.height = pct(p.b[3], IH); img.style.zIndex = p.z; if (p.r) img.style.rotate = p.r + "deg";
     art.appendChild(img);
   });
@@ -370,7 +370,7 @@ function wish(alive){ return new Promise(function(res){ capOff(); window.progVis
 
 /* ===== 开头：拆礼物卡片（C 从中间撕开）+ 声音 + 小字 + 进度条 ===== */
 var AC2 = null, BUF2 = {}, SG = {tear:1.6, whoosh:1.2, drop0:1.4, drop1:1.4, drop2:1.4, chime:1.1, blow:1.6, pop:1.2, ding:1.2}, NOTES = [1, 1.125, 1.25, 1.5, 1.667, 2, 2.25, 2.5], COMP2 = null;
-function ac2(){ if (!AC2) { try { AC2 = new (window.AudioContext || window.webkitAudioContext)(); Object.keys(SG).forEach(function(n){ fetch("f15/" + n + ".mp3").then(function(r){ return r.arrayBuffer(); }).then(function(b){ AC2.decodeAudioData(b, function(d){ BUF2[n] = d; }); }).catch(function(){}); }); } catch(e) {} } if (AC2 && AC2.state === "suspended") AC2.resume(); }
+function ac2(){ if (!AC2) { try { AC2 = new (window.AudioContext || window.webkitAudioContext)(); Object.keys(SG).forEach(function(n){ fetch("assets/shared-sounds-and-cursor/" + n + ".mp3").then(function(r){ return r.arrayBuffer(); }).then(function(b){ AC2.decodeAudioData(b, function(d){ BUF2[n] = d; }); }).catch(function(){}); }); } catch(e) {} } if (AC2 && AC2.state === "suspended") AC2.resume(); }
 setTimeout(function(){ try { ac2(); } catch(e) {} }, 0); function snd(n, i){ if (!AC2 || !BUF2[n]) return; if (!COMP2) { COMP2 = AC2.createDynamicsCompressor(); COMP2.threshold.value = -8; COMP2.ratio.value = 12; COMP2.connect(AC2.destination); } var s = AC2.createBufferSource(), g = AC2.createGain(); s.buffer = BUF2[n]; s.playbackRate.value = i != null ? NOTES[i % 8] : (n.indexOf("drop") === 0 ? .92 + Math.random() * .16 : 1); g.gain.value = SG[n]; s.connect(g); g.connect(COMP2); s.start(); }
 function cap(t){ var c = $(".cap2"); if (!c) { c = document.createElement("p"); c.className = "cap2"; stage.appendChild(c); } c.textContent = t; c.style.fontSize = Math.max(12, stage.clientHeight * .032) + "px"; c.animate([{opacity:0, transform:"translateY(8px)"}, {opacity:1, transform:"none"}], {duration:700, easing:"ease-out", fill:"forwards"}); }
 function capOff(){ var c = $(".cap2"); if (c) c.animate([{opacity:1}, {opacity:0}], {duration:500, fill:"forwards"}); }
@@ -380,9 +380,9 @@ var IW2 = 736, IH2 = 1042, ANG2 = 3.3;
 function ov2(card, k, x, y, html, cls, fs){ var e = document.createElement("div"); e.className = "ov " + (cls || ""); e.innerHTML = html; e.style.left = x * k + "px"; e.style.top = y * k + "px"; e.style.fontSize = fs * k + "px"; e.style.transform = "rotate(" + ANG2 + "deg)"; card.appendChild(e); return e; }
 function makeLid(par, W, H){
   var k = H / IH2, pw = IW2 * k, px = (W - pw) / 2, lid = document.createElement("div"); lid.className = "lay2"; par.appendChild(lid);
-  lid.style.backgroundImage = "url('o/kraft.webp')"; lid.style.backgroundSize = (136 * k) + "px " + (1200 * k) + "px"; lid.style.backgroundPosition = px + "px 0";
+  lid.style.backgroundImage = "url('assets/gift-envelope/kraft.webp')"; lid.style.backgroundSize = (136 * k) + "px " + (1200 * k) + "px"; lid.style.backgroundPosition = px + "px 0";
   var pkg = document.createElement("div"); pkg.className = "pkg2"; pkg.style.left = px + "px"; pkg.style.width = pw + "px"; lid.appendChild(pkg);
-  var cl = document.createElement("img"); cl.src = "o/closed.webp"; cl.alt = ""; pkg.appendChild(cl);
+  var cl = document.createElement("img"); cl.src = "assets/gift-envelope/closed.webp"; cl.alt = ""; pkg.appendChild(cl);
   var card = document.createElement("div"); card.className = "cardin2"; pkg.appendChild(card);
   ov2(card, k, 488, 138, "<b>Happy</b> <span>Birthday</span><small>= a birthday gift, made only for you</small>", "brand", 21);
   
